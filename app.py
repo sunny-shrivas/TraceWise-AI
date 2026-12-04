@@ -200,6 +200,7 @@ with st.sidebar:
 
     st.title("🤖 TraceWise AI")
 
+    st.markdown("**A SUNIST.AI product**")
     st.caption("One Design Change. Complete Engineering Impact.")
 
     st.divider()
@@ -272,6 +273,7 @@ It automatically:
 
 st.title("🤖 TraceWise AI")
 
+st.markdown("**A SUNIST.AI product**")
 st.caption("One Design Change. Complete Engineering Impact.")
 
 st.divider()
@@ -621,3 +623,15 @@ if st.button("🚀 Analyze Change", use_container_width=True, type="primary"):
             st.text(jira_ticket)
         else:
             st.info("No JIRA ticket was generated for this run.")
+
+# -------------------------------------------------------
+# SUNIST.AI BRAND FOOTER
+# -------------------------------------------------------
+
+st.divider()
+st.markdown(
+    "<div style=\"text-align:center; padding: 0.75rem 0; opacity: 0.8;\">"
+    "<strong>SUNIST.AI</strong> &nbsp;·&nbsp; Building intelligent systems for the future"
+    "<br><small>TraceWise AI is a SUNIST.AI product</small></div>",
+    unsafe_allow_html=True,
+)
