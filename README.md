@@ -2,9 +2,11 @@
 
 **One Design Change. Complete Engineering Impact.**
 
+**A SUNIST.AI product**
+
 TraceWise AI is a multi-agent engineering change impact analysis platform built for Hackathon 2026. It helps engineering teams understand how a proposed design change can affect connected components, documents, requirements, tests, and other engineering artifacts.
 
-A user describes a proposed change in natural language. TraceWise AI analyzes the change, traces related artifacts through an engineering knowledge graph, assesses potential risks, evaluates traceability results against reference data, and prepares a structured impact report and JIRA-style ticket draft.
+Created within the **SUNIST.AI** ecosystem, TraceWise AI demonstrates how agentic AI and engineering knowledge graphs can support complex change-impact workflows.
 
 > **Project status:** Hackathon / portfolio project. Results are decision-support outputs and should be reviewed by qualified engineering stakeholders before being used for real design or safety decisions.
 
@@ -30,7 +32,7 @@ A user describes a proposed change in natural language. TraceWise AI analyzes th
 
 ## Architecture
 
-`mermaid
+```mermaid
 flowchart TD
     U[Engineering change request] --> A[Streamlit application]
     A --> O[Orchestrator]
@@ -42,7 +44,8 @@ flowchart TD
     E --> P[Report Agent]
     P --> J[JIRA Agent]
     J --> D[Impact dashboard and outputs]
-`
+    B[SUNIST.AI] -. product ecosystem .-> A
+```
 
 ### Agents and supporting modules
 
@@ -68,7 +71,7 @@ flowchart TD
 
 ## Repository structure
 
-`text
+```text
 .
 ├── agents/                 # Change, traceability, risk, report, JIRA agents and orchestrator
 ├── data/                   # Engineering artifacts and relationship data
@@ -83,7 +86,7 @@ flowchart TD
 ├── graph.html              # Graph visualization page
 ├── requirements.txt        # Python dependencies
 └── README.md
-`
+```
 
 ## Getting started
 
@@ -95,49 +98,49 @@ flowchart TD
 
 ### 2. Clone the repository
 
-`bash
+```bash
 git clone https://github.com/sunny-shrivas/TraceWise-AI.git
 cd TraceWise-AI
-`
+```
 
 ### 3. Create and activate a virtual environment
 
 macOS / Linux:
 
-`bash
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
-`
+```
 
 Windows PowerShell:
 
-`powershell
+```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
-`
+```
 
 ### 4. Install dependencies
 
-`bash
+```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
-`
+```
 
 ### 5. Configure your API key
 
 Create a file named `.env` in the project root:
 
-`env
+```env
 GEMINI_API_KEY=your_gemini_api_key_here
-`
+```
 
 The application loads the key from the environment. **Never commit your real `.env` file or publish API keys.** The repository's `.gitignore` excludes `.env`.
 
 ### 6. Run the application
 
-`bash
+```bash
 streamlit run app.py
-`
+```
 
 Open the local URL printed by Streamlit (usually http://localhost:8501).
 
@@ -151,9 +154,9 @@ Open the local URL printed by Streamlit (usually http://localhost:8501).
 
 Example change request:
 
-`text
+```text
 Increase battery capacity from 50Ah to 70Ah
-`
+```
 
 Other useful examples include changes to coolant flow rate, inverter switching frequency, high-voltage interlock debounce time, and cell-balancing thresholds.
 
@@ -176,6 +179,12 @@ These metrics measure agreement with the project's available ground-truth data. 
 - Review uploaded documents and generated reports before sharing them.
 - Treat impact and risk outputs as decision support; require engineering review before acting on them.
 
+## About SUNIST.AI
+
+**SUNIST.AI** is the parent brand behind this project and an emerging AI-first technology venture focused on building intelligent products and systems.
+
+TraceWise AI is one project in the SUNIST.AI ecosystem.
+
 ## Current scope and future improvements
 
 Potential next steps for the project:
@@ -191,5 +200,9 @@ Potential next steps for the project:
 Built for **LTTS Global OpenHack 2026**.
 
 ---
+
+**TraceWise AI · A SUNIST.AI product**
+
+Building intelligent systems for the future.
 
 If you find the project useful, consider starring the repository.
