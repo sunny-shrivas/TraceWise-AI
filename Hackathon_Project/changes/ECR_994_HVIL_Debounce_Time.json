@@ -1,0 +1,7 @@
+{
+  "ECR_ID": "ECR-994",
+  "description": "Requesting updates to HVIL Debounce Time based on recent fleet telemetry.",
+  "author": "Systems Eng Dept",
+  "priority": "MEDIUM",
+  "impact_scope": "Global Fleet"
+}

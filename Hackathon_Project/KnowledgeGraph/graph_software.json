@@ -1,0 +1,3002 @@
+{
+  "SOFTWARE_NODE_001": {
+    "connected_components": [
+      "SOFTWARE_NODE_50",
+      "SOFTWARE_NODE_15",
+      "SOFTWARE_NODE_222",
+      "SOFTWARE_NODE_120",
+      "SOFTWARE_NODE_234"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_002": {
+    "connected_components": [
+      "SOFTWARE_NODE_246",
+      "SOFTWARE_NODE_128",
+      "SOFTWARE_NODE_124",
+      "SOFTWARE_NODE_146",
+      "SOFTWARE_NODE_239"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_003": {
+    "connected_components": [
+      "SOFTWARE_NODE_73",
+      "SOFTWARE_NODE_48",
+      "SOFTWARE_NODE_178",
+      "SOFTWARE_NODE_81",
+      "SOFTWARE_NODE_42"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_004": {
+    "connected_components": [
+      "SOFTWARE_NODE_164",
+      "SOFTWARE_NODE_62",
+      "SOFTWARE_NODE_2",
+      "SOFTWARE_NODE_161",
+      "SOFTWARE_NODE_119"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_005": {
+    "connected_components": [
+      "SOFTWARE_NODE_59",
+      "SOFTWARE_NODE_32",
+      "SOFTWARE_NODE_158",
+      "SOFTWARE_NODE_150",
+      "SOFTWARE_NODE_143"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_006": {
+    "connected_components": [
+      "SOFTWARE_NODE_6",
+      "SOFTWARE_NODE_166",
+      "SOFTWARE_NODE_128",
+      "SOFTWARE_NODE_114",
+      "SOFTWARE_NODE_186"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_007": {
+    "connected_components": [
+      "SOFTWARE_NODE_158",
+      "SOFTWARE_NODE_22",
+      "SOFTWARE_NODE_10",
+      "SOFTWARE_NODE_79",
+      "SOFTWARE_NODE_115"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_008": {
+    "connected_components": [
+      "SOFTWARE_NODE_250",
+      "SOFTWARE_NODE_85",
+      "SOFTWARE_NODE_72",
+      "SOFTWARE_NODE_211",
+      "SOFTWARE_NODE_140"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_009": {
+    "connected_components": [
+      "SOFTWARE_NODE_205",
+      "SOFTWARE_NODE_198",
+      "SOFTWARE_NODE_59",
+      "SOFTWARE_NODE_165",
+      "SOFTWARE_NODE_195"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_010": {
+    "connected_components": [
+      "SOFTWARE_NODE_217",
+      "SOFTWARE_NODE_243",
+      "SOFTWARE_NODE_29",
+      "SOFTWARE_NODE_248",
+      "SOFTWARE_NODE_159"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_011": {
+    "connected_components": [
+      "SOFTWARE_NODE_94",
+      "SOFTWARE_NODE_109",
+      "SOFTWARE_NODE_114",
+      "SOFTWARE_NODE_103",
+      "SOFTWARE_NODE_184"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_012": {
+    "connected_components": [
+      "SOFTWARE_NODE_41",
+      "SOFTWARE_NODE_241",
+      "SOFTWARE_NODE_102",
+      "SOFTWARE_NODE_248",
+      "SOFTWARE_NODE_65"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_013": {
+    "connected_components": [
+      "SOFTWARE_NODE_170",
+      "SOFTWARE_NODE_24",
+      "SOFTWARE_NODE_238",
+      "SOFTWARE_NODE_117",
+      "SOFTWARE_NODE_188"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_014": {
+    "connected_components": [
+      "SOFTWARE_NODE_91",
+      "SOFTWARE_NODE_4",
+      "SOFTWARE_NODE_80",
+      "SOFTWARE_NODE_204",
+      "SOFTWARE_NODE_67"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_015": {
+    "connected_components": [
+      "SOFTWARE_NODE_1",
+      "SOFTWARE_NODE_71",
+      "SOFTWARE_NODE_116",
+      "SOFTWARE_NODE_76",
+      "SOFTWARE_NODE_64"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_016": {
+    "connected_components": [
+      "SOFTWARE_NODE_57",
+      "SOFTWARE_NODE_56",
+      "SOFTWARE_NODE_16",
+      "SOFTWARE_NODE_224",
+      "SOFTWARE_NODE_150"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_017": {
+    "connected_components": [
+      "SOFTWARE_NODE_181",
+      "SOFTWARE_NODE_28",
+      "SOFTWARE_NODE_240",
+      "SOFTWARE_NODE_76",
+      "SOFTWARE_NODE_157"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_018": {
+    "connected_components": [
+      "SOFTWARE_NODE_102",
+      "SOFTWARE_NODE_232",
+      "SOFTWARE_NODE_121",
+      "SOFTWARE_NODE_49",
+      "SOFTWARE_NODE_83"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_019": {
+    "connected_components": [
+      "SOFTWARE_NODE_202",
+      "SOFTWARE_NODE_99",
+      "SOFTWARE_NODE_179",
+      "SOFTWARE_NODE_83",
+      "SOFTWARE_NODE_63"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_020": {
+    "connected_components": [
+      "SOFTWARE_NODE_122",
+      "SOFTWARE_NODE_155",
+      "SOFTWARE_NODE_117",
+      "SOFTWARE_NODE_82",
+      "SOFTWARE_NODE_74"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_021": {
+    "connected_components": [
+      "SOFTWARE_NODE_127",
+      "SOFTWARE_NODE_90",
+      "SOFTWARE_NODE_123",
+      "SOFTWARE_NODE_159",
+      "SOFTWARE_NODE_248"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_022": {
+    "connected_components": [
+      "SOFTWARE_NODE_195",
+      "SOFTWARE_NODE_56",
+      "SOFTWARE_NODE_129",
+      "SOFTWARE_NODE_186",
+      "SOFTWARE_NODE_110"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_023": {
+    "connected_components": [
+      "SOFTWARE_NODE_97",
+      "SOFTWARE_NODE_220",
+      "SOFTWARE_NODE_99",
+      "SOFTWARE_NODE_15",
+      "SOFTWARE_NODE_95"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_024": {
+    "connected_components": [
+      "SOFTWARE_NODE_215",
+      "SOFTWARE_NODE_56",
+      "SOFTWARE_NODE_136",
+      "SOFTWARE_NODE_49",
+      "SOFTWARE_NODE_150"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_025": {
+    "connected_components": [
+      "SOFTWARE_NODE_144",
+      "SOFTWARE_NODE_94",
+      "SOFTWARE_NODE_47",
+      "SOFTWARE_NODE_58",
+      "SOFTWARE_NODE_184"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_026": {
+    "connected_components": [
+      "SOFTWARE_NODE_5",
+      "SOFTWARE_NODE_23",
+      "SOFTWARE_NODE_238",
+      "SOFTWARE_NODE_231",
+      "SOFTWARE_NODE_116"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_027": {
+    "connected_components": [
+      "SOFTWARE_NODE_135",
+      "SOFTWARE_NODE_226",
+      "SOFTWARE_NODE_157",
+      "SOFTWARE_NODE_193",
+      "SOFTWARE_NODE_47"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_028": {
+    "connected_components": [
+      "SOFTWARE_NODE_174",
+      "SOFTWARE_NODE_90",
+      "SOFTWARE_NODE_7",
+      "SOFTWARE_NODE_57",
+      "SOFTWARE_NODE_204"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_029": {
+    "connected_components": [
+      "SOFTWARE_NODE_154",
+      "SOFTWARE_NODE_185",
+      "SOFTWARE_NODE_69",
+      "SOFTWARE_NODE_189",
+      "SOFTWARE_NODE_26"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_030": {
+    "connected_components": [
+      "SOFTWARE_NODE_171",
+      "SOFTWARE_NODE_49",
+      "SOFTWARE_NODE_130",
+      "SOFTWARE_NODE_196",
+      "SOFTWARE_NODE_65"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_031": {
+    "connected_components": [
+      "SOFTWARE_NODE_108",
+      "SOFTWARE_NODE_62",
+      "SOFTWARE_NODE_198",
+      "SOFTWARE_NODE_9",
+      "SOFTWARE_NODE_21"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_032": {
+    "connected_components": [
+      "SOFTWARE_NODE_64",
+      "SOFTWARE_NODE_26",
+      "SOFTWARE_NODE_61",
+      "SOFTWARE_NODE_178",
+      "SOFTWARE_NODE_234"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_033": {
+    "connected_components": [
+      "SOFTWARE_NODE_43",
+      "SOFTWARE_NODE_126",
+      "SOFTWARE_NODE_53",
+      "SOFTWARE_NODE_64",
+      "SOFTWARE_NODE_217"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_034": {
+    "connected_components": [
+      "SOFTWARE_NODE_13",
+      "SOFTWARE_NODE_157",
+      "SOFTWARE_NODE_196",
+      "SOFTWARE_NODE_197",
+      "SOFTWARE_NODE_73"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_035": {
+    "connected_components": [
+      "SOFTWARE_NODE_177",
+      "SOFTWARE_NODE_234",
+      "SOFTWARE_NODE_202",
+      "SOFTWARE_NODE_95",
+      "SOFTWARE_NODE_211"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_036": {
+    "connected_components": [
+      "SOFTWARE_NODE_226",
+      "SOFTWARE_NODE_174",
+      "SOFTWARE_NODE_171",
+      "SOFTWARE_NODE_97",
+      "SOFTWARE_NODE_21"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_037": {
+    "connected_components": [
+      "SOFTWARE_NODE_20",
+      "SOFTWARE_NODE_192",
+      "SOFTWARE_NODE_247",
+      "SOFTWARE_NODE_206",
+      "SOFTWARE_NODE_249"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_038": {
+    "connected_components": [
+      "SOFTWARE_NODE_192",
+      "SOFTWARE_NODE_241",
+      "SOFTWARE_NODE_157",
+      "SOFTWARE_NODE_182",
+      "SOFTWARE_NODE_104"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_039": {
+    "connected_components": [
+      "SOFTWARE_NODE_113",
+      "SOFTWARE_NODE_79",
+      "SOFTWARE_NODE_26",
+      "SOFTWARE_NODE_7",
+      "SOFTWARE_NODE_205"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_040": {
+    "connected_components": [
+      "SOFTWARE_NODE_102",
+      "SOFTWARE_NODE_27",
+      "SOFTWARE_NODE_48",
+      "SOFTWARE_NODE_102",
+      "SOFTWARE_NODE_66"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_041": {
+    "connected_components": [
+      "SOFTWARE_NODE_63",
+      "SOFTWARE_NODE_158",
+      "SOFTWARE_NODE_166",
+      "SOFTWARE_NODE_140",
+      "SOFTWARE_NODE_75"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_042": {
+    "connected_components": [
+      "SOFTWARE_NODE_24",
+      "SOFTWARE_NODE_36",
+      "SOFTWARE_NODE_198",
+      "SOFTWARE_NODE_58",
+      "SOFTWARE_NODE_106"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_043": {
+    "connected_components": [
+      "SOFTWARE_NODE_10",
+      "SOFTWARE_NODE_146",
+      "SOFTWARE_NODE_234",
+      "SOFTWARE_NODE_152",
+      "SOFTWARE_NODE_197"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_044": {
+    "connected_components": [
+      "SOFTWARE_NODE_91",
+      "SOFTWARE_NODE_33",
+      "SOFTWARE_NODE_185",
+      "SOFTWARE_NODE_29",
+      "SOFTWARE_NODE_140"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_045": {
+    "connected_components": [
+      "SOFTWARE_NODE_72",
+      "SOFTWARE_NODE_142",
+      "SOFTWARE_NODE_202",
+      "SOFTWARE_NODE_199",
+      "SOFTWARE_NODE_151"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_046": {
+    "connected_components": [
+      "SOFTWARE_NODE_4",
+      "SOFTWARE_NODE_130",
+      "SOFTWARE_NODE_139",
+      "SOFTWARE_NODE_141",
+      "SOFTWARE_NODE_15"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_047": {
+    "connected_components": [
+      "SOFTWARE_NODE_95",
+      "SOFTWARE_NODE_153",
+      "SOFTWARE_NODE_29",
+      "SOFTWARE_NODE_231",
+      "SOFTWARE_NODE_18"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_048": {
+    "connected_components": [
+      "SOFTWARE_NODE_79",
+      "SOFTWARE_NODE_74",
+      "SOFTWARE_NODE_62",
+      "SOFTWARE_NODE_9",
+      "SOFTWARE_NODE_185"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_049": {
+    "connected_components": [
+      "SOFTWARE_NODE_203",
+      "SOFTWARE_NODE_82",
+      "SOFTWARE_NODE_95",
+      "SOFTWARE_NODE_177",
+      "SOFTWARE_NODE_233"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_050": {
+    "connected_components": [
+      "SOFTWARE_NODE_53",
+      "SOFTWARE_NODE_43",
+      "SOFTWARE_NODE_50",
+      "SOFTWARE_NODE_41",
+      "SOFTWARE_NODE_59"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_051": {
+    "connected_components": [
+      "SOFTWARE_NODE_160",
+      "SOFTWARE_NODE_180",
+      "SOFTWARE_NODE_94",
+      "SOFTWARE_NODE_205",
+      "SOFTWARE_NODE_107"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_052": {
+    "connected_components": [
+      "SOFTWARE_NODE_55",
+      "SOFTWARE_NODE_102",
+      "SOFTWARE_NODE_75",
+      "SOFTWARE_NODE_28",
+      "SOFTWARE_NODE_194"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_053": {
+    "connected_components": [
+      "SOFTWARE_NODE_42",
+      "SOFTWARE_NODE_207",
+      "SOFTWARE_NODE_135",
+      "SOFTWARE_NODE_203",
+      "SOFTWARE_NODE_221"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_054": {
+    "connected_components": [
+      "SOFTWARE_NODE_75",
+      "SOFTWARE_NODE_65",
+      "SOFTWARE_NODE_104",
+      "SOFTWARE_NODE_167",
+      "SOFTWARE_NODE_230"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_055": {
+    "connected_components": [
+      "SOFTWARE_NODE_104",
+      "SOFTWARE_NODE_66",
+      "SOFTWARE_NODE_55",
+      "SOFTWARE_NODE_179",
+      "SOFTWARE_NODE_221"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_056": {
+    "connected_components": [
+      "SOFTWARE_NODE_27",
+      "SOFTWARE_NODE_220",
+      "SOFTWARE_NODE_145",
+      "SOFTWARE_NODE_78",
+      "SOFTWARE_NODE_26"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_057": {
+    "connected_components": [
+      "SOFTWARE_NODE_113",
+      "SOFTWARE_NODE_70",
+      "SOFTWARE_NODE_235",
+      "SOFTWARE_NODE_89",
+      "SOFTWARE_NODE_106"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_058": {
+    "connected_components": [
+      "SOFTWARE_NODE_62",
+      "SOFTWARE_NODE_246",
+      "SOFTWARE_NODE_230",
+      "SOFTWARE_NODE_170",
+      "SOFTWARE_NODE_96"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_059": {
+    "connected_components": [
+      "SOFTWARE_NODE_88",
+      "SOFTWARE_NODE_75",
+      "SOFTWARE_NODE_199",
+      "SOFTWARE_NODE_161",
+      "SOFTWARE_NODE_29"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_060": {
+    "connected_components": [
+      "SOFTWARE_NODE_198",
+      "SOFTWARE_NODE_228",
+      "SOFTWARE_NODE_165",
+      "SOFTWARE_NODE_63",
+      "SOFTWARE_NODE_230"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_061": {
+    "connected_components": [
+      "SOFTWARE_NODE_126",
+      "SOFTWARE_NODE_23",
+      "SOFTWARE_NODE_26",
+      "SOFTWARE_NODE_212",
+      "SOFTWARE_NODE_42"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_062": {
+    "connected_components": [
+      "SOFTWARE_NODE_78",
+      "SOFTWARE_NODE_116",
+      "SOFTWARE_NODE_220",
+      "SOFTWARE_NODE_69",
+      "SOFTWARE_NODE_174"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_063": {
+    "connected_components": [
+      "SOFTWARE_NODE_87",
+      "SOFTWARE_NODE_166",
+      "SOFTWARE_NODE_138",
+      "SOFTWARE_NODE_74",
+      "SOFTWARE_NODE_80"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_064": {
+    "connected_components": [
+      "SOFTWARE_NODE_79",
+      "SOFTWARE_NODE_107",
+      "SOFTWARE_NODE_94",
+      "SOFTWARE_NODE_250",
+      "SOFTWARE_NODE_97"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_065": {
+    "connected_components": [
+      "SOFTWARE_NODE_191",
+      "SOFTWARE_NODE_72",
+      "SOFTWARE_NODE_220",
+      "SOFTWARE_NODE_81",
+      "SOFTWARE_NODE_15"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_066": {
+    "connected_components": [
+      "SOFTWARE_NODE_224",
+      "SOFTWARE_NODE_125",
+      "SOFTWARE_NODE_35",
+      "SOFTWARE_NODE_127",
+      "SOFTWARE_NODE_75"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_067": {
+    "connected_components": [
+      "SOFTWARE_NODE_72",
+      "SOFTWARE_NODE_198",
+      "SOFTWARE_NODE_204",
+      "SOFTWARE_NODE_116",
+      "SOFTWARE_NODE_191"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_068": {
+    "connected_components": [
+      "SOFTWARE_NODE_155",
+      "SOFTWARE_NODE_247",
+      "SOFTWARE_NODE_12",
+      "SOFTWARE_NODE_89",
+      "SOFTWARE_NODE_98"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_069": {
+    "connected_components": [
+      "SOFTWARE_NODE_52",
+      "SOFTWARE_NODE_224",
+      "SOFTWARE_NODE_195",
+      "SOFTWARE_NODE_84",
+      "SOFTWARE_NODE_80"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_070": {
+    "connected_components": [
+      "SOFTWARE_NODE_98",
+      "SOFTWARE_NODE_229",
+      "SOFTWARE_NODE_48",
+      "SOFTWARE_NODE_228",
+      "SOFTWARE_NODE_244"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_071": {
+    "connected_components": [
+      "SOFTWARE_NODE_76",
+      "SOFTWARE_NODE_73",
+      "SOFTWARE_NODE_245",
+      "SOFTWARE_NODE_39",
+      "SOFTWARE_NODE_146"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_072": {
+    "connected_components": [
+      "SOFTWARE_NODE_98",
+      "SOFTWARE_NODE_69",
+      "SOFTWARE_NODE_200",
+      "SOFTWARE_NODE_48",
+      "SOFTWARE_NODE_22"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_073": {
+    "connected_components": [
+      "SOFTWARE_NODE_38",
+      "SOFTWARE_NODE_172",
+      "SOFTWARE_NODE_188",
+      "SOFTWARE_NODE_95",
+      "SOFTWARE_NODE_80"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_074": {
+    "connected_components": [
+      "SOFTWARE_NODE_135",
+      "SOFTWARE_NODE_12",
+      "SOFTWARE_NODE_110",
+      "SOFTWARE_NODE_151",
+      "SOFTWARE_NODE_29"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_075": {
+    "connected_components": [
+      "SOFTWARE_NODE_109",
+      "SOFTWARE_NODE_98",
+      "SOFTWARE_NODE_14",
+      "SOFTWARE_NODE_133",
+      "SOFTWARE_NODE_46"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_076": {
+    "connected_components": [
+      "SOFTWARE_NODE_177",
+      "SOFTWARE_NODE_39",
+      "SOFTWARE_NODE_10",
+      "SOFTWARE_NODE_102",
+      "SOFTWARE_NODE_150"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_077": {
+    "connected_components": [
+      "SOFTWARE_NODE_46",
+      "SOFTWARE_NODE_166",
+      "SOFTWARE_NODE_77",
+      "SOFTWARE_NODE_185",
+      "SOFTWARE_NODE_42"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_078": {
+    "connected_components": [
+      "SOFTWARE_NODE_200",
+      "SOFTWARE_NODE_30",
+      "SOFTWARE_NODE_247",
+      "SOFTWARE_NODE_105",
+      "SOFTWARE_NODE_133"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_079": {
+    "connected_components": [
+      "SOFTWARE_NODE_202",
+      "SOFTWARE_NODE_222",
+      "SOFTWARE_NODE_197",
+      "SOFTWARE_NODE_250",
+      "SOFTWARE_NODE_104"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_080": {
+    "connected_components": [
+      "SOFTWARE_NODE_13",
+      "SOFTWARE_NODE_173",
+      "SOFTWARE_NODE_60",
+      "SOFTWARE_NODE_133",
+      "SOFTWARE_NODE_197"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_081": {
+    "connected_components": [
+      "SOFTWARE_NODE_76",
+      "SOFTWARE_NODE_194",
+      "SOFTWARE_NODE_211",
+      "SOFTWARE_NODE_75",
+      "SOFTWARE_NODE_16"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_082": {
+    "connected_components": [
+      "SOFTWARE_NODE_89",
+      "SOFTWARE_NODE_134",
+      "SOFTWARE_NODE_220",
+      "SOFTWARE_NODE_127",
+      "SOFTWARE_NODE_54"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_083": {
+    "connected_components": [
+      "SOFTWARE_NODE_22",
+      "SOFTWARE_NODE_245",
+      "SOFTWARE_NODE_240",
+      "SOFTWARE_NODE_102",
+      "SOFTWARE_NODE_157"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_084": {
+    "connected_components": [
+      "SOFTWARE_NODE_35",
+      "SOFTWARE_NODE_233",
+      "SOFTWARE_NODE_44",
+      "SOFTWARE_NODE_87",
+      "SOFTWARE_NODE_10"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_085": {
+    "connected_components": [
+      "SOFTWARE_NODE_69",
+      "SOFTWARE_NODE_20",
+      "SOFTWARE_NODE_199",
+      "SOFTWARE_NODE_214",
+      "SOFTWARE_NODE_224"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_086": {
+    "connected_components": [
+      "SOFTWARE_NODE_196",
+      "SOFTWARE_NODE_139",
+      "SOFTWARE_NODE_119",
+      "SOFTWARE_NODE_124",
+      "SOFTWARE_NODE_63"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_087": {
+    "connected_components": [
+      "SOFTWARE_NODE_187",
+      "SOFTWARE_NODE_218",
+      "SOFTWARE_NODE_175",
+      "SOFTWARE_NODE_244",
+      "SOFTWARE_NODE_106"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_088": {
+    "connected_components": [
+      "SOFTWARE_NODE_129",
+      "SOFTWARE_NODE_223",
+      "SOFTWARE_NODE_201",
+      "SOFTWARE_NODE_111",
+      "SOFTWARE_NODE_146"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_089": {
+    "connected_components": [
+      "SOFTWARE_NODE_4",
+      "SOFTWARE_NODE_228",
+      "SOFTWARE_NODE_138",
+      "SOFTWARE_NODE_136",
+      "SOFTWARE_NODE_59"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_090": {
+    "connected_components": [
+      "SOFTWARE_NODE_111",
+      "SOFTWARE_NODE_179",
+      "SOFTWARE_NODE_230",
+      "SOFTWARE_NODE_187",
+      "SOFTWARE_NODE_221"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_091": {
+    "connected_components": [
+      "SOFTWARE_NODE_214",
+      "SOFTWARE_NODE_188",
+      "SOFTWARE_NODE_210",
+      "SOFTWARE_NODE_190",
+      "SOFTWARE_NODE_80"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_092": {
+    "connected_components": [
+      "SOFTWARE_NODE_218",
+      "SOFTWARE_NODE_127",
+      "SOFTWARE_NODE_1",
+      "SOFTWARE_NODE_147",
+      "SOFTWARE_NODE_127"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_093": {
+    "connected_components": [
+      "SOFTWARE_NODE_1",
+      "SOFTWARE_NODE_4",
+      "SOFTWARE_NODE_202",
+      "SOFTWARE_NODE_88",
+      "SOFTWARE_NODE_236"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_094": {
+    "connected_components": [
+      "SOFTWARE_NODE_204",
+      "SOFTWARE_NODE_68",
+      "SOFTWARE_NODE_163",
+      "SOFTWARE_NODE_91",
+      "SOFTWARE_NODE_181"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_095": {
+    "connected_components": [
+      "SOFTWARE_NODE_36",
+      "SOFTWARE_NODE_174",
+      "SOFTWARE_NODE_177",
+      "SOFTWARE_NODE_11",
+      "SOFTWARE_NODE_63"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_096": {
+    "connected_components": [
+      "SOFTWARE_NODE_111",
+      "SOFTWARE_NODE_168",
+      "SOFTWARE_NODE_201",
+      "SOFTWARE_NODE_166",
+      "SOFTWARE_NODE_86"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_097": {
+    "connected_components": [
+      "SOFTWARE_NODE_89",
+      "SOFTWARE_NODE_73",
+      "SOFTWARE_NODE_4",
+      "SOFTWARE_NODE_228",
+      "SOFTWARE_NODE_79"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_098": {
+    "connected_components": [
+      "SOFTWARE_NODE_64",
+      "SOFTWARE_NODE_104",
+      "SOFTWARE_NODE_61",
+      "SOFTWARE_NODE_189",
+      "SOFTWARE_NODE_54"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_099": {
+    "connected_components": [
+      "SOFTWARE_NODE_217",
+      "SOFTWARE_NODE_60",
+      "SOFTWARE_NODE_170",
+      "SOFTWARE_NODE_51",
+      "SOFTWARE_NODE_54"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_100": {
+    "connected_components": [
+      "SOFTWARE_NODE_224",
+      "SOFTWARE_NODE_127",
+      "SOFTWARE_NODE_67",
+      "SOFTWARE_NODE_178",
+      "SOFTWARE_NODE_141"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_101": {
+    "connected_components": [
+      "SOFTWARE_NODE_247",
+      "SOFTWARE_NODE_78",
+      "SOFTWARE_NODE_13",
+      "SOFTWARE_NODE_202",
+      "SOFTWARE_NODE_103"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_102": {
+    "connected_components": [
+      "SOFTWARE_NODE_100",
+      "SOFTWARE_NODE_196",
+      "SOFTWARE_NODE_72",
+      "SOFTWARE_NODE_82",
+      "SOFTWARE_NODE_224"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_103": {
+    "connected_components": [
+      "SOFTWARE_NODE_49",
+      "SOFTWARE_NODE_149",
+      "SOFTWARE_NODE_74",
+      "SOFTWARE_NODE_247",
+      "SOFTWARE_NODE_233"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_104": {
+    "connected_components": [
+      "SOFTWARE_NODE_149",
+      "SOFTWARE_NODE_145",
+      "SOFTWARE_NODE_125",
+      "SOFTWARE_NODE_66",
+      "SOFTWARE_NODE_177"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_105": {
+    "connected_components": [
+      "SOFTWARE_NODE_60",
+      "SOFTWARE_NODE_207",
+      "SOFTWARE_NODE_84",
+      "SOFTWARE_NODE_32",
+      "SOFTWARE_NODE_237"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_106": {
+    "connected_components": [
+      "SOFTWARE_NODE_69",
+      "SOFTWARE_NODE_120",
+      "SOFTWARE_NODE_41",
+      "SOFTWARE_NODE_105",
+      "SOFTWARE_NODE_149"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_107": {
+    "connected_components": [
+      "SOFTWARE_NODE_72",
+      "SOFTWARE_NODE_30",
+      "SOFTWARE_NODE_221",
+      "SOFTWARE_NODE_234",
+      "SOFTWARE_NODE_52"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_108": {
+    "connected_components": [
+      "SOFTWARE_NODE_39",
+      "SOFTWARE_NODE_138",
+      "SOFTWARE_NODE_127",
+      "SOFTWARE_NODE_177",
+      "SOFTWARE_NODE_113"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_109": {
+    "connected_components": [
+      "SOFTWARE_NODE_186",
+      "SOFTWARE_NODE_59",
+      "SOFTWARE_NODE_154",
+      "SOFTWARE_NODE_92",
+      "SOFTWARE_NODE_190"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_110": {
+    "connected_components": [
+      "SOFTWARE_NODE_223",
+      "SOFTWARE_NODE_115",
+      "SOFTWARE_NODE_21",
+      "SOFTWARE_NODE_35",
+      "SOFTWARE_NODE_202"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_111": {
+    "connected_components": [
+      "SOFTWARE_NODE_195",
+      "SOFTWARE_NODE_200",
+      "SOFTWARE_NODE_33",
+      "SOFTWARE_NODE_10",
+      "SOFTWARE_NODE_108"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_112": {
+    "connected_components": [
+      "SOFTWARE_NODE_242",
+      "SOFTWARE_NODE_228",
+      "SOFTWARE_NODE_235",
+      "SOFTWARE_NODE_247",
+      "SOFTWARE_NODE_162"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_113": {
+    "connected_components": [
+      "SOFTWARE_NODE_228",
+      "SOFTWARE_NODE_200",
+      "SOFTWARE_NODE_6",
+      "SOFTWARE_NODE_69",
+      "SOFTWARE_NODE_65"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_114": {
+    "connected_components": [
+      "SOFTWARE_NODE_76",
+      "SOFTWARE_NODE_2",
+      "SOFTWARE_NODE_100",
+      "SOFTWARE_NODE_35",
+      "SOFTWARE_NODE_66"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_115": {
+    "connected_components": [
+      "SOFTWARE_NODE_128",
+      "SOFTWARE_NODE_73",
+      "SOFTWARE_NODE_214",
+      "SOFTWARE_NODE_143",
+      "SOFTWARE_NODE_30"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_116": {
+    "connected_components": [
+      "SOFTWARE_NODE_12",
+      "SOFTWARE_NODE_219",
+      "SOFTWARE_NODE_148",
+      "SOFTWARE_NODE_31",
+      "SOFTWARE_NODE_250"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_117": {
+    "connected_components": [
+      "SOFTWARE_NODE_213",
+      "SOFTWARE_NODE_103",
+      "SOFTWARE_NODE_43",
+      "SOFTWARE_NODE_86",
+      "SOFTWARE_NODE_25"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_118": {
+    "connected_components": [
+      "SOFTWARE_NODE_232",
+      "SOFTWARE_NODE_177",
+      "SOFTWARE_NODE_236",
+      "SOFTWARE_NODE_154",
+      "SOFTWARE_NODE_106"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_119": {
+    "connected_components": [
+      "SOFTWARE_NODE_35",
+      "SOFTWARE_NODE_102",
+      "SOFTWARE_NODE_115",
+      "SOFTWARE_NODE_30",
+      "SOFTWARE_NODE_5"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_120": {
+    "connected_components": [
+      "SOFTWARE_NODE_174",
+      "SOFTWARE_NODE_166",
+      "SOFTWARE_NODE_23",
+      "SOFTWARE_NODE_129",
+      "SOFTWARE_NODE_203"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_121": {
+    "connected_components": [
+      "SOFTWARE_NODE_92",
+      "SOFTWARE_NODE_178",
+      "SOFTWARE_NODE_233",
+      "SOFTWARE_NODE_133",
+      "SOFTWARE_NODE_212"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_122": {
+    "connected_components": [
+      "SOFTWARE_NODE_195",
+      "SOFTWARE_NODE_123",
+      "SOFTWARE_NODE_96",
+      "SOFTWARE_NODE_130",
+      "SOFTWARE_NODE_237"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_123": {
+    "connected_components": [
+      "SOFTWARE_NODE_139",
+      "SOFTWARE_NODE_183",
+      "SOFTWARE_NODE_80",
+      "SOFTWARE_NODE_250",
+      "SOFTWARE_NODE_49"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_124": {
+    "connected_components": [
+      "SOFTWARE_NODE_141",
+      "SOFTWARE_NODE_187",
+      "SOFTWARE_NODE_234",
+      "SOFTWARE_NODE_144",
+      "SOFTWARE_NODE_53"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_125": {
+    "connected_components": [
+      "SOFTWARE_NODE_46",
+      "SOFTWARE_NODE_94",
+      "SOFTWARE_NODE_101",
+      "SOFTWARE_NODE_30",
+      "SOFTWARE_NODE_10"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_126": {
+    "connected_components": [
+      "SOFTWARE_NODE_41",
+      "SOFTWARE_NODE_213",
+      "SOFTWARE_NODE_114",
+      "SOFTWARE_NODE_247",
+      "SOFTWARE_NODE_241"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_127": {
+    "connected_components": [
+      "SOFTWARE_NODE_117",
+      "SOFTWARE_NODE_116",
+      "SOFTWARE_NODE_184",
+      "SOFTWARE_NODE_118",
+      "SOFTWARE_NODE_242"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_128": {
+    "connected_components": [
+      "SOFTWARE_NODE_29",
+      "SOFTWARE_NODE_61",
+      "SOFTWARE_NODE_200",
+      "SOFTWARE_NODE_248",
+      "SOFTWARE_NODE_225"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_129": {
+    "connected_components": [
+      "SOFTWARE_NODE_119",
+      "SOFTWARE_NODE_20",
+      "SOFTWARE_NODE_171",
+      "SOFTWARE_NODE_57",
+      "SOFTWARE_NODE_87"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_130": {
+    "connected_components": [
+      "SOFTWARE_NODE_23",
+      "SOFTWARE_NODE_230",
+      "SOFTWARE_NODE_189",
+      "SOFTWARE_NODE_112",
+      "SOFTWARE_NODE_13"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_131": {
+    "connected_components": [
+      "SOFTWARE_NODE_81",
+      "SOFTWARE_NODE_230",
+      "SOFTWARE_NODE_13",
+      "SOFTWARE_NODE_77",
+      "SOFTWARE_NODE_54"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_132": {
+    "connected_components": [
+      "SOFTWARE_NODE_195",
+      "SOFTWARE_NODE_50",
+      "SOFTWARE_NODE_101",
+      "SOFTWARE_NODE_178",
+      "SOFTWARE_NODE_159"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_133": {
+    "connected_components": [
+      "SOFTWARE_NODE_156",
+      "SOFTWARE_NODE_116",
+      "SOFTWARE_NODE_214",
+      "SOFTWARE_NODE_226",
+      "SOFTWARE_NODE_210"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_134": {
+    "connected_components": [
+      "SOFTWARE_NODE_187",
+      "SOFTWARE_NODE_33",
+      "SOFTWARE_NODE_179",
+      "SOFTWARE_NODE_95",
+      "SOFTWARE_NODE_193"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_135": {
+    "connected_components": [
+      "SOFTWARE_NODE_17",
+      "SOFTWARE_NODE_193",
+      "SOFTWARE_NODE_162",
+      "SOFTWARE_NODE_163",
+      "SOFTWARE_NODE_69"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_136": {
+    "connected_components": [
+      "SOFTWARE_NODE_212",
+      "SOFTWARE_NODE_124",
+      "SOFTWARE_NODE_193",
+      "SOFTWARE_NODE_52",
+      "SOFTWARE_NODE_55"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_137": {
+    "connected_components": [
+      "SOFTWARE_NODE_151",
+      "SOFTWARE_NODE_153",
+      "SOFTWARE_NODE_223",
+      "SOFTWARE_NODE_143",
+      "SOFTWARE_NODE_76"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_138": {
+    "connected_components": [
+      "SOFTWARE_NODE_151",
+      "SOFTWARE_NODE_149",
+      "SOFTWARE_NODE_28",
+      "SOFTWARE_NODE_98",
+      "SOFTWARE_NODE_237"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_139": {
+    "connected_components": [
+      "SOFTWARE_NODE_187",
+      "SOFTWARE_NODE_79",
+      "SOFTWARE_NODE_185",
+      "SOFTWARE_NODE_95",
+      "SOFTWARE_NODE_158"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_140": {
+    "connected_components": [
+      "SOFTWARE_NODE_175",
+      "SOFTWARE_NODE_161",
+      "SOFTWARE_NODE_245",
+      "SOFTWARE_NODE_82",
+      "SOFTWARE_NODE_131"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_141": {
+    "connected_components": [
+      "SOFTWARE_NODE_173",
+      "SOFTWARE_NODE_21",
+      "SOFTWARE_NODE_99",
+      "SOFTWARE_NODE_247",
+      "SOFTWARE_NODE_102"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_142": {
+    "connected_components": [
+      "SOFTWARE_NODE_26",
+      "SOFTWARE_NODE_95",
+      "SOFTWARE_NODE_65",
+      "SOFTWARE_NODE_202",
+      "SOFTWARE_NODE_215"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_143": {
+    "connected_components": [
+      "SOFTWARE_NODE_216",
+      "SOFTWARE_NODE_92",
+      "SOFTWARE_NODE_119",
+      "SOFTWARE_NODE_201",
+      "SOFTWARE_NODE_132"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_144": {
+    "connected_components": [
+      "SOFTWARE_NODE_103",
+      "SOFTWARE_NODE_116",
+      "SOFTWARE_NODE_102",
+      "SOFTWARE_NODE_149",
+      "SOFTWARE_NODE_249"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_145": {
+    "connected_components": [
+      "SOFTWARE_NODE_170",
+      "SOFTWARE_NODE_205",
+      "SOFTWARE_NODE_33",
+      "SOFTWARE_NODE_85",
+      "SOFTWARE_NODE_206"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_146": {
+    "connected_components": [
+      "SOFTWARE_NODE_1",
+      "SOFTWARE_NODE_234",
+      "SOFTWARE_NODE_97",
+      "SOFTWARE_NODE_164",
+      "SOFTWARE_NODE_219"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_147": {
+    "connected_components": [
+      "SOFTWARE_NODE_174",
+      "SOFTWARE_NODE_117",
+      "SOFTWARE_NODE_230",
+      "SOFTWARE_NODE_54",
+      "SOFTWARE_NODE_196"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_148": {
+    "connected_components": [
+      "SOFTWARE_NODE_71",
+      "SOFTWARE_NODE_62",
+      "SOFTWARE_NODE_172",
+      "SOFTWARE_NODE_108",
+      "SOFTWARE_NODE_42"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_149": {
+    "connected_components": [
+      "SOFTWARE_NODE_53",
+      "SOFTWARE_NODE_152",
+      "SOFTWARE_NODE_104",
+      "SOFTWARE_NODE_190",
+      "SOFTWARE_NODE_244"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_150": {
+    "connected_components": [
+      "SOFTWARE_NODE_130",
+      "SOFTWARE_NODE_94",
+      "SOFTWARE_NODE_110",
+      "SOFTWARE_NODE_149",
+      "SOFTWARE_NODE_222"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_151": {
+    "connected_components": [
+      "SOFTWARE_NODE_70",
+      "SOFTWARE_NODE_8",
+      "SOFTWARE_NODE_196",
+      "SOFTWARE_NODE_176",
+      "SOFTWARE_NODE_15"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_152": {
+    "connected_components": [
+      "SOFTWARE_NODE_219",
+      "SOFTWARE_NODE_238",
+      "SOFTWARE_NODE_29",
+      "SOFTWARE_NODE_204",
+      "SOFTWARE_NODE_51"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_153": {
+    "connected_components": [
+      "SOFTWARE_NODE_61",
+      "SOFTWARE_NODE_63",
+      "SOFTWARE_NODE_32",
+      "SOFTWARE_NODE_127",
+      "SOFTWARE_NODE_43"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_154": {
+    "connected_components": [
+      "SOFTWARE_NODE_27",
+      "SOFTWARE_NODE_164",
+      "SOFTWARE_NODE_41",
+      "SOFTWARE_NODE_177",
+      "SOFTWARE_NODE_101"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_155": {
+    "connected_components": [
+      "SOFTWARE_NODE_159",
+      "SOFTWARE_NODE_150",
+      "SOFTWARE_NODE_134",
+      "SOFTWARE_NODE_149",
+      "SOFTWARE_NODE_21"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_156": {
+    "connected_components": [
+      "SOFTWARE_NODE_236",
+      "SOFTWARE_NODE_184",
+      "SOFTWARE_NODE_60",
+      "SOFTWARE_NODE_159",
+      "SOFTWARE_NODE_10"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_157": {
+    "connected_components": [
+      "SOFTWARE_NODE_183",
+      "SOFTWARE_NODE_165",
+      "SOFTWARE_NODE_45",
+      "SOFTWARE_NODE_124",
+      "SOFTWARE_NODE_182"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_158": {
+    "connected_components": [
+      "SOFTWARE_NODE_200",
+      "SOFTWARE_NODE_15",
+      "SOFTWARE_NODE_5",
+      "SOFTWARE_NODE_65",
+      "SOFTWARE_NODE_210"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_159": {
+    "connected_components": [
+      "SOFTWARE_NODE_141",
+      "SOFTWARE_NODE_143",
+      "SOFTWARE_NODE_109",
+      "SOFTWARE_NODE_76",
+      "SOFTWARE_NODE_85"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_160": {
+    "connected_components": [
+      "SOFTWARE_NODE_141",
+      "SOFTWARE_NODE_60",
+      "SOFTWARE_NODE_21",
+      "SOFTWARE_NODE_172",
+      "SOFTWARE_NODE_114"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_161": {
+    "connected_components": [
+      "SOFTWARE_NODE_121",
+      "SOFTWARE_NODE_228",
+      "SOFTWARE_NODE_227",
+      "SOFTWARE_NODE_59",
+      "SOFTWARE_NODE_183"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_162": {
+    "connected_components": [
+      "SOFTWARE_NODE_141",
+      "SOFTWARE_NODE_133",
+      "SOFTWARE_NODE_61",
+      "SOFTWARE_NODE_55",
+      "SOFTWARE_NODE_221"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_163": {
+    "connected_components": [
+      "SOFTWARE_NODE_225",
+      "SOFTWARE_NODE_91",
+      "SOFTWARE_NODE_96",
+      "SOFTWARE_NODE_222",
+      "SOFTWARE_NODE_116"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_164": {
+    "connected_components": [
+      "SOFTWARE_NODE_184",
+      "SOFTWARE_NODE_107",
+      "SOFTWARE_NODE_37",
+      "SOFTWARE_NODE_114",
+      "SOFTWARE_NODE_117"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_165": {
+    "connected_components": [
+      "SOFTWARE_NODE_69",
+      "SOFTWARE_NODE_3",
+      "SOFTWARE_NODE_67",
+      "SOFTWARE_NODE_174",
+      "SOFTWARE_NODE_132"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_166": {
+    "connected_components": [
+      "SOFTWARE_NODE_204",
+      "SOFTWARE_NODE_174",
+      "SOFTWARE_NODE_42",
+      "SOFTWARE_NODE_154",
+      "SOFTWARE_NODE_141"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_167": {
+    "connected_components": [
+      "SOFTWARE_NODE_62",
+      "SOFTWARE_NODE_217",
+      "SOFTWARE_NODE_173",
+      "SOFTWARE_NODE_99",
+      "SOFTWARE_NODE_242"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_168": {
+    "connected_components": [
+      "SOFTWARE_NODE_231",
+      "SOFTWARE_NODE_174",
+      "SOFTWARE_NODE_217",
+      "SOFTWARE_NODE_205",
+      "SOFTWARE_NODE_80"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_169": {
+    "connected_components": [
+      "SOFTWARE_NODE_123",
+      "SOFTWARE_NODE_219",
+      "SOFTWARE_NODE_233",
+      "SOFTWARE_NODE_243",
+      "SOFTWARE_NODE_82"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_170": {
+    "connected_components": [
+      "SOFTWARE_NODE_197",
+      "SOFTWARE_NODE_127",
+      "SOFTWARE_NODE_105",
+      "SOFTWARE_NODE_123",
+      "SOFTWARE_NODE_52"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_171": {
+    "connected_components": [
+      "SOFTWARE_NODE_127",
+      "SOFTWARE_NODE_125",
+      "SOFTWARE_NODE_235",
+      "SOFTWARE_NODE_154",
+      "SOFTWARE_NODE_39"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_172": {
+    "connected_components": [
+      "SOFTWARE_NODE_163",
+      "SOFTWARE_NODE_133",
+      "SOFTWARE_NODE_108",
+      "SOFTWARE_NODE_246",
+      "SOFTWARE_NODE_236"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_173": {
+    "connected_components": [
+      "SOFTWARE_NODE_151",
+      "SOFTWARE_NODE_138",
+      "SOFTWARE_NODE_25",
+      "SOFTWARE_NODE_10",
+      "SOFTWARE_NODE_16"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_174": {
+    "connected_components": [
+      "SOFTWARE_NODE_167",
+      "SOFTWARE_NODE_119",
+      "SOFTWARE_NODE_189",
+      "SOFTWARE_NODE_115",
+      "SOFTWARE_NODE_31"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_175": {
+    "connected_components": [
+      "SOFTWARE_NODE_173",
+      "SOFTWARE_NODE_90",
+      "SOFTWARE_NODE_63",
+      "SOFTWARE_NODE_166",
+      "SOFTWARE_NODE_36"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_176": {
+    "connected_components": [
+      "SOFTWARE_NODE_20",
+      "SOFTWARE_NODE_160",
+      "SOFTWARE_NODE_156",
+      "SOFTWARE_NODE_197",
+      "SOFTWARE_NODE_111"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_177": {
+    "connected_components": [
+      "SOFTWARE_NODE_156",
+      "SOFTWARE_NODE_228",
+      "SOFTWARE_NODE_224",
+      "SOFTWARE_NODE_84",
+      "SOFTWARE_NODE_185"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_178": {
+    "connected_components": [
+      "SOFTWARE_NODE_130",
+      "SOFTWARE_NODE_172",
+      "SOFTWARE_NODE_179",
+      "SOFTWARE_NODE_7",
+      "SOFTWARE_NODE_244"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_179": {
+    "connected_components": [
+      "SOFTWARE_NODE_157",
+      "SOFTWARE_NODE_81",
+      "SOFTWARE_NODE_219",
+      "SOFTWARE_NODE_127",
+      "SOFTWARE_NODE_141"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_180": {
+    "connected_components": [
+      "SOFTWARE_NODE_245",
+      "SOFTWARE_NODE_194",
+      "SOFTWARE_NODE_190",
+      "SOFTWARE_NODE_226",
+      "SOFTWARE_NODE_46"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_181": {
+    "connected_components": [
+      "SOFTWARE_NODE_227",
+      "SOFTWARE_NODE_193",
+      "SOFTWARE_NODE_190",
+      "SOFTWARE_NODE_10",
+      "SOFTWARE_NODE_99"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_182": {
+    "connected_components": [
+      "SOFTWARE_NODE_139",
+      "SOFTWARE_NODE_81",
+      "SOFTWARE_NODE_180",
+      "SOFTWARE_NODE_166",
+      "SOFTWARE_NODE_248"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_183": {
+    "connected_components": [
+      "SOFTWARE_NODE_120",
+      "SOFTWARE_NODE_196",
+      "SOFTWARE_NODE_221",
+      "SOFTWARE_NODE_55",
+      "SOFTWARE_NODE_64"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_184": {
+    "connected_components": [
+      "SOFTWARE_NODE_195",
+      "SOFTWARE_NODE_108",
+      "SOFTWARE_NODE_76",
+      "SOFTWARE_NODE_24",
+      "SOFTWARE_NODE_88"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_185": {
+    "connected_components": [
+      "SOFTWARE_NODE_122",
+      "SOFTWARE_NODE_160",
+      "SOFTWARE_NODE_74",
+      "SOFTWARE_NODE_86",
+      "SOFTWARE_NODE_10"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_186": {
+    "connected_components": [
+      "SOFTWARE_NODE_37",
+      "SOFTWARE_NODE_26",
+      "SOFTWARE_NODE_125",
+      "SOFTWARE_NODE_40",
+      "SOFTWARE_NODE_146"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_187": {
+    "connected_components": [
+      "SOFTWARE_NODE_246",
+      "SOFTWARE_NODE_198",
+      "SOFTWARE_NODE_181",
+      "SOFTWARE_NODE_8",
+      "SOFTWARE_NODE_85"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_188": {
+    "connected_components": [
+      "SOFTWARE_NODE_25",
+      "SOFTWARE_NODE_111",
+      "SOFTWARE_NODE_29",
+      "SOFTWARE_NODE_195",
+      "SOFTWARE_NODE_61"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_189": {
+    "connected_components": [
+      "SOFTWARE_NODE_114",
+      "SOFTWARE_NODE_113",
+      "SOFTWARE_NODE_116",
+      "SOFTWARE_NODE_107",
+      "SOFTWARE_NODE_84"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_190": {
+    "connected_components": [
+      "SOFTWARE_NODE_246",
+      "SOFTWARE_NODE_45",
+      "SOFTWARE_NODE_33",
+      "SOFTWARE_NODE_93",
+      "SOFTWARE_NODE_180"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_191": {
+    "connected_components": [
+      "SOFTWARE_NODE_180",
+      "SOFTWARE_NODE_43",
+      "SOFTWARE_NODE_250",
+      "SOFTWARE_NODE_238",
+      "SOFTWARE_NODE_225"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_192": {
+    "connected_components": [
+      "SOFTWARE_NODE_148",
+      "SOFTWARE_NODE_205",
+      "SOFTWARE_NODE_110",
+      "SOFTWARE_NODE_148",
+      "SOFTWARE_NODE_211"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_193": {
+    "connected_components": [
+      "SOFTWARE_NODE_123",
+      "SOFTWARE_NODE_141",
+      "SOFTWARE_NODE_238",
+      "SOFTWARE_NODE_62",
+      "SOFTWARE_NODE_239"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_194": {
+    "connected_components": [
+      "SOFTWARE_NODE_105",
+      "SOFTWARE_NODE_185",
+      "SOFTWARE_NODE_241",
+      "SOFTWARE_NODE_29",
+      "SOFTWARE_NODE_128"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_195": {
+    "connected_components": [
+      "SOFTWARE_NODE_122",
+      "SOFTWARE_NODE_156",
+      "SOFTWARE_NODE_228",
+      "SOFTWARE_NODE_40",
+      "SOFTWARE_NODE_41"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_196": {
+    "connected_components": [
+      "SOFTWARE_NODE_111",
+      "SOFTWARE_NODE_163",
+      "SOFTWARE_NODE_234",
+      "SOFTWARE_NODE_109",
+      "SOFTWARE_NODE_2"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_197": {
+    "connected_components": [
+      "SOFTWARE_NODE_170",
+      "SOFTWARE_NODE_34",
+      "SOFTWARE_NODE_207",
+      "SOFTWARE_NODE_161",
+      "SOFTWARE_NODE_173"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_198": {
+    "connected_components": [
+      "SOFTWARE_NODE_156",
+      "SOFTWARE_NODE_234",
+      "SOFTWARE_NODE_64",
+      "SOFTWARE_NODE_169",
+      "SOFTWARE_NODE_110"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_199": {
+    "connected_components": [
+      "SOFTWARE_NODE_150",
+      "SOFTWARE_NODE_202",
+      "SOFTWARE_NODE_69",
+      "SOFTWARE_NODE_80",
+      "SOFTWARE_NODE_153"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_200": {
+    "connected_components": [
+      "SOFTWARE_NODE_203",
+      "SOFTWARE_NODE_156",
+      "SOFTWARE_NODE_136",
+      "SOFTWARE_NODE_196",
+      "SOFTWARE_NODE_86"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_201": {
+    "connected_components": [
+      "SOFTWARE_NODE_221",
+      "SOFTWARE_NODE_126",
+      "SOFTWARE_NODE_242",
+      "SOFTWARE_NODE_203",
+      "SOFTWARE_NODE_204"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_202": {
+    "connected_components": [
+      "SOFTWARE_NODE_71",
+      "SOFTWARE_NODE_245",
+      "SOFTWARE_NODE_133",
+      "SOFTWARE_NODE_99",
+      "SOFTWARE_NODE_13"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_203": {
+    "connected_components": [
+      "SOFTWARE_NODE_88",
+      "SOFTWARE_NODE_233",
+      "SOFTWARE_NODE_59",
+      "SOFTWARE_NODE_36",
+      "SOFTWARE_NODE_118"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_204": {
+    "connected_components": [
+      "SOFTWARE_NODE_30",
+      "SOFTWARE_NODE_17",
+      "SOFTWARE_NODE_57",
+      "SOFTWARE_NODE_163",
+      "SOFTWARE_NODE_32"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_205": {
+    "connected_components": [
+      "SOFTWARE_NODE_22",
+      "SOFTWARE_NODE_91",
+      "SOFTWARE_NODE_139",
+      "SOFTWARE_NODE_187",
+      "SOFTWARE_NODE_163"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_206": {
+    "connected_components": [
+      "SOFTWARE_NODE_11",
+      "SOFTWARE_NODE_94",
+      "SOFTWARE_NODE_34",
+      "SOFTWARE_NODE_233",
+      "SOFTWARE_NODE_200"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_207": {
+    "connected_components": [
+      "SOFTWARE_NODE_29",
+      "SOFTWARE_NODE_70",
+      "SOFTWARE_NODE_200",
+      "SOFTWARE_NODE_47",
+      "SOFTWARE_NODE_179"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_208": {
+    "connected_components": [
+      "SOFTWARE_NODE_233",
+      "SOFTWARE_NODE_229",
+      "SOFTWARE_NODE_42",
+      "SOFTWARE_NODE_35",
+      "SOFTWARE_NODE_2"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_209": {
+    "connected_components": [
+      "SOFTWARE_NODE_61",
+      "SOFTWARE_NODE_164",
+      "SOFTWARE_NODE_34",
+      "SOFTWARE_NODE_178",
+      "SOFTWARE_NODE_65"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_210": {
+    "connected_components": [
+      "SOFTWARE_NODE_150",
+      "SOFTWARE_NODE_140",
+      "SOFTWARE_NODE_11",
+      "SOFTWARE_NODE_94",
+      "SOFTWARE_NODE_140"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_211": {
+    "connected_components": [
+      "SOFTWARE_NODE_183",
+      "SOFTWARE_NODE_244",
+      "SOFTWARE_NODE_46",
+      "SOFTWARE_NODE_1",
+      "SOFTWARE_NODE_189"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_212": {
+    "connected_components": [
+      "SOFTWARE_NODE_246",
+      "SOFTWARE_NODE_246",
+      "SOFTWARE_NODE_62",
+      "SOFTWARE_NODE_159",
+      "SOFTWARE_NODE_145"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_213": {
+    "connected_components": [
+      "SOFTWARE_NODE_202",
+      "SOFTWARE_NODE_3",
+      "SOFTWARE_NODE_202",
+      "SOFTWARE_NODE_20",
+      "SOFTWARE_NODE_142"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_214": {
+    "connected_components": [
+      "SOFTWARE_NODE_56",
+      "SOFTWARE_NODE_222",
+      "SOFTWARE_NODE_59",
+      "SOFTWARE_NODE_99",
+      "SOFTWARE_NODE_17"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_215": {
+    "connected_components": [
+      "SOFTWARE_NODE_189",
+      "SOFTWARE_NODE_217",
+      "SOFTWARE_NODE_210",
+      "SOFTWARE_NODE_147",
+      "SOFTWARE_NODE_174"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_216": {
+    "connected_components": [
+      "SOFTWARE_NODE_14",
+      "SOFTWARE_NODE_146",
+      "SOFTWARE_NODE_100",
+      "SOFTWARE_NODE_96",
+      "SOFTWARE_NODE_241"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_217": {
+    "connected_components": [
+      "SOFTWARE_NODE_102",
+      "SOFTWARE_NODE_219",
+      "SOFTWARE_NODE_27",
+      "SOFTWARE_NODE_18",
+      "SOFTWARE_NODE_70"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_218": {
+    "connected_components": [
+      "SOFTWARE_NODE_1",
+      "SOFTWARE_NODE_113",
+      "SOFTWARE_NODE_203",
+      "SOFTWARE_NODE_124",
+      "SOFTWARE_NODE_191"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_219": {
+    "connected_components": [
+      "SOFTWARE_NODE_48",
+      "SOFTWARE_NODE_249",
+      "SOFTWARE_NODE_129",
+      "SOFTWARE_NODE_221",
+      "SOFTWARE_NODE_181"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_220": {
+    "connected_components": [
+      "SOFTWARE_NODE_112",
+      "SOFTWARE_NODE_204",
+      "SOFTWARE_NODE_116",
+      "SOFTWARE_NODE_192",
+      "SOFTWARE_NODE_105"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_221": {
+    "connected_components": [
+      "SOFTWARE_NODE_62",
+      "SOFTWARE_NODE_159",
+      "SOFTWARE_NODE_17",
+      "SOFTWARE_NODE_53",
+      "SOFTWARE_NODE_46"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_222": {
+    "connected_components": [
+      "SOFTWARE_NODE_164",
+      "SOFTWARE_NODE_54",
+      "SOFTWARE_NODE_56",
+      "SOFTWARE_NODE_110",
+      "SOFTWARE_NODE_206"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_223": {
+    "connected_components": [
+      "SOFTWARE_NODE_22",
+      "SOFTWARE_NODE_81",
+      "SOFTWARE_NODE_39",
+      "SOFTWARE_NODE_69",
+      "SOFTWARE_NODE_190"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_224": {
+    "connected_components": [
+      "SOFTWARE_NODE_118",
+      "SOFTWARE_NODE_3",
+      "SOFTWARE_NODE_131",
+      "SOFTWARE_NODE_137",
+      "SOFTWARE_NODE_70"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_225": {
+    "connected_components": [
+      "SOFTWARE_NODE_216",
+      "SOFTWARE_NODE_124",
+      "SOFTWARE_NODE_135",
+      "SOFTWARE_NODE_18",
+      "SOFTWARE_NODE_138"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_226": {
+    "connected_components": [
+      "SOFTWARE_NODE_117",
+      "SOFTWARE_NODE_142",
+      "SOFTWARE_NODE_211",
+      "SOFTWARE_NODE_9",
+      "SOFTWARE_NODE_178"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_227": {
+    "connected_components": [
+      "SOFTWARE_NODE_122",
+      "SOFTWARE_NODE_16",
+      "SOFTWARE_NODE_100",
+      "SOFTWARE_NODE_28",
+      "SOFTWARE_NODE_168"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_228": {
+    "connected_components": [
+      "SOFTWARE_NODE_202",
+      "SOFTWARE_NODE_74",
+      "SOFTWARE_NODE_6",
+      "SOFTWARE_NODE_174",
+      "SOFTWARE_NODE_89"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_229": {
+    "connected_components": [
+      "SOFTWARE_NODE_179",
+      "SOFTWARE_NODE_197",
+      "SOFTWARE_NODE_144",
+      "SOFTWARE_NODE_230",
+      "SOFTWARE_NODE_155"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_230": {
+    "connected_components": [
+      "SOFTWARE_NODE_179",
+      "SOFTWARE_NODE_204",
+      "SOFTWARE_NODE_50",
+      "SOFTWARE_NODE_100",
+      "SOFTWARE_NODE_153"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_231": {
+    "connected_components": [
+      "SOFTWARE_NODE_114",
+      "SOFTWARE_NODE_185",
+      "SOFTWARE_NODE_179",
+      "SOFTWARE_NODE_3",
+      "SOFTWARE_NODE_193"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_232": {
+    "connected_components": [
+      "SOFTWARE_NODE_163",
+      "SOFTWARE_NODE_98",
+      "SOFTWARE_NODE_116",
+      "SOFTWARE_NODE_80",
+      "SOFTWARE_NODE_234"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_233": {
+    "connected_components": [
+      "SOFTWARE_NODE_39",
+      "SOFTWARE_NODE_180",
+      "SOFTWARE_NODE_229",
+      "SOFTWARE_NODE_25",
+      "SOFTWARE_NODE_25"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_234": {
+    "connected_components": [
+      "SOFTWARE_NODE_133",
+      "SOFTWARE_NODE_110",
+      "SOFTWARE_NODE_69",
+      "SOFTWARE_NODE_222",
+      "SOFTWARE_NODE_224"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_235": {
+    "connected_components": [
+      "SOFTWARE_NODE_144",
+      "SOFTWARE_NODE_76",
+      "SOFTWARE_NODE_73",
+      "SOFTWARE_NODE_76",
+      "SOFTWARE_NODE_240"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_236": {
+    "connected_components": [
+      "SOFTWARE_NODE_154",
+      "SOFTWARE_NODE_149",
+      "SOFTWARE_NODE_222",
+      "SOFTWARE_NODE_26",
+      "SOFTWARE_NODE_164"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_237": {
+    "connected_components": [
+      "SOFTWARE_NODE_103",
+      "SOFTWARE_NODE_95",
+      "SOFTWARE_NODE_186",
+      "SOFTWARE_NODE_120",
+      "SOFTWARE_NODE_214"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_238": {
+    "connected_components": [
+      "SOFTWARE_NODE_75",
+      "SOFTWARE_NODE_33",
+      "SOFTWARE_NODE_204",
+      "SOFTWARE_NODE_160",
+      "SOFTWARE_NODE_214"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_239": {
+    "connected_components": [
+      "SOFTWARE_NODE_158",
+      "SOFTWARE_NODE_180",
+      "SOFTWARE_NODE_189",
+      "SOFTWARE_NODE_144",
+      "SOFTWARE_NODE_140"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_240": {
+    "connected_components": [
+      "SOFTWARE_NODE_221",
+      "SOFTWARE_NODE_194",
+      "SOFTWARE_NODE_134",
+      "SOFTWARE_NODE_66",
+      "SOFTWARE_NODE_125"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_241": {
+    "connected_components": [
+      "SOFTWARE_NODE_146",
+      "SOFTWARE_NODE_192",
+      "SOFTWARE_NODE_4",
+      "SOFTWARE_NODE_166",
+      "SOFTWARE_NODE_52"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_242": {
+    "connected_components": [
+      "SOFTWARE_NODE_169",
+      "SOFTWARE_NODE_209",
+      "SOFTWARE_NODE_109",
+      "SOFTWARE_NODE_135",
+      "SOFTWARE_NODE_158"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_243": {
+    "connected_components": [
+      "SOFTWARE_NODE_210",
+      "SOFTWARE_NODE_46",
+      "SOFTWARE_NODE_54",
+      "SOFTWARE_NODE_230",
+      "SOFTWARE_NODE_248"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_244": {
+    "connected_components": [
+      "SOFTWARE_NODE_60",
+      "SOFTWARE_NODE_79",
+      "SOFTWARE_NODE_98",
+      "SOFTWARE_NODE_237",
+      "SOFTWARE_NODE_80"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_245": {
+    "connected_components": [
+      "SOFTWARE_NODE_43",
+      "SOFTWARE_NODE_78",
+      "SOFTWARE_NODE_207",
+      "SOFTWARE_NODE_76",
+      "SOFTWARE_NODE_82"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_246": {
+    "connected_components": [
+      "SOFTWARE_NODE_114",
+      "SOFTWARE_NODE_73",
+      "SOFTWARE_NODE_37",
+      "SOFTWARE_NODE_216",
+      "SOFTWARE_NODE_250"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_247": {
+    "connected_components": [
+      "SOFTWARE_NODE_105",
+      "SOFTWARE_NODE_205",
+      "SOFTWARE_NODE_7",
+      "SOFTWARE_NODE_139",
+      "SOFTWARE_NODE_216"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_248": {
+    "connected_components": [
+      "SOFTWARE_NODE_198",
+      "SOFTWARE_NODE_90",
+      "SOFTWARE_NODE_100",
+      "SOFTWARE_NODE_167",
+      "SOFTWARE_NODE_108"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_249": {
+    "connected_components": [
+      "SOFTWARE_NODE_52",
+      "SOFTWARE_NODE_161",
+      "SOFTWARE_NODE_111",
+      "SOFTWARE_NODE_179",
+      "SOFTWARE_NODE_140"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "SOFTWARE_NODE_250": {
+    "connected_components": [
+      "SOFTWARE_NODE_98",
+      "SOFTWARE_NODE_73",
+      "SOFTWARE_NODE_151",
+      "SOFTWARE_NODE_154",
+      "SOFTWARE_NODE_9"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  }
+}

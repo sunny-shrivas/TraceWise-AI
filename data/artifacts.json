@@ -1,0 +1,74 @@
+[
+    {
+      "artifact_id": "ART-001",
+      "requirement_id": "REQ-001",
+      "name": "Battery Capacity Requirement",
+      "type": "Requirement",
+      "owner": "Systems Team",
+      "version": "1.0"
+    },
+    {
+      "artifact_id": "ART-002",
+      "requirement_id": "REQ-001",
+      "name": "Battery System Design",
+      "type": "System Design",
+      "owner": "Systems Team",
+      "version": "1.0"
+    },
+    {
+      "artifact_id": "ART-003",
+      "requirement_id": "REQ-001",
+      "name": "Battery CAD Model",
+      "type": "CAD",
+      "owner": "Mechanical Team",
+      "version": "2.1"
+    },
+    {
+      "artifact_id": "ART-004",
+      "requirement_id": "REQ-001",
+      "name": "Battery Electrical Schematic",
+      "type": "Schematic",
+      "owner": "Electrical Team",
+      "version": "3.0"
+    },
+    {
+      "artifact_id": "ART-005",
+      "requirement_id": "REQ-001",
+      "name": "Battery PCB Layout",
+      "type": "PCB",
+      "owner": "Hardware Team",
+      "version": "1.5"
+    },
+    {
+      "artifact_id": "ART-006",
+      "requirement_id": "REQ-001",
+      "name": "Battery Assembly BOM",
+      "type": "BOM",
+      "owner": "Manufacturing Team",
+      "version": "5.2"
+    },
+    {
+      "artifact_id": "ART-007",
+      "requirement_id": "REQ-001",
+      "name": "Battery Validation Test",
+      "type": "Test Case",
+      "owner": "QA Team",
+      "version": "1.4"
+    },
+    {
+      "artifact_id": "ART-008",
+      "requirement_id": "REQ-001",
+      "name": "Battery Work Instruction",
+      "type": "Manufacturing",
+      "owner": "Production Team",
+      "version": "2.0"
+    },
+    {
+      "artifact_id": "ART-009",
+      "requirement_id": "REQ-001",
+      "name": "Battery User Manual",
+      "type": "Documentation",
+      "owner": "Documentation Team",
+      "version": "4.0"
+    }
+  ]

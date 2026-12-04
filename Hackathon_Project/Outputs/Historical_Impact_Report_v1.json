@@ -1,0 +1,12 @@
+{
+  "Report_ID": "REP-2026-01",
+  "Status": "RESOLVED",
+  "Artifacts_Impacted": 18,
+  "Auto_Generated_Tickets": [
+    "JIRA-20467",
+    "JIRA-93004",
+    "JIRA-52982",
+    "JIRA-81239",
+    "JIRA-46200"
+  ]
+}

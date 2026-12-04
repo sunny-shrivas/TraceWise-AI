@@ -1,0 +1,56 @@
+[
+    {
+        "requirement_id": "REQ-001",
+        "component_id": "COMP-001",
+        "title": "Battery Capacity",
+        "description": "Battery pack shall provide a capacity of 50Ah.",
+        "priority": "High",
+        "verification": "Battery Capacity Test",
+        "status": "Approved"
+    },
+    {
+        "requirement_id": "REQ-002",
+        "component_id": "COMP-001",
+        "title": "Battery Voltage",
+        "description": "Battery pack shall operate at 400V nominal.",
+        "priority": "High",
+        "verification": "Voltage Validation Test",
+        "status": "Approved"
+    },
+    {
+        "requirement_id": "REQ-003",
+        "component_id": "COMP-002",
+        "title": "Cell Balancing",
+        "description": "BMS shall balance cells during charging.",
+        "priority": "High",
+        "verification": "Cell Balancing Test",
+        "status": "Approved"
+    },
+    {
+        "requirement_id": "REQ-004",
+        "component_id": "COMP-003",
+        "title": "Temperature Monitoring",
+        "description": "Temperature sensor shall measure within ±1°C accuracy.",
+        "priority": "Medium",
+        "verification": "Temperature Calibration Test",
+        "status": "Approved"
+    },
+    {
+        "requirement_id": "REQ-005",
+        "component_id": "COMP-004",
+        "title": "Current Measurement",
+        "description": "Current sensor shall measure up to 300A.",
+        "priority": "High",
+        "verification": "Current Sensor Validation",
+        "status": "Approved"
+    },
+    {
+        "requirement_id": "REQ-006",
+        "component_id": "COMP-005",
+        "title": "Power Distribution",
+        "description": "Power PCB shall support 300A continuous current.",
+        "priority": "High",
+        "verification": "PCB Load Test",
+        "status": "Approved"
+    }
+]

@@ -1,0 +1,7 @@
+{
+  "ECR_ID": "ECR-991",
+  "description": "Requesting updates to Sensor Bypass based on recent fleet telemetry.",
+  "author": "Systems Eng Dept",
+  "priority": "HIGH",
+  "impact_scope": "Global Fleet"
+}

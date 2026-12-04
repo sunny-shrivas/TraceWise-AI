@@ -1,0 +1,7 @@
+{
+  "ECR_ID": "ECR-998",
+  "description": "Requesting updates to CAN Timeout Limits based on recent fleet telemetry.",
+  "author": "Systems Eng Dept",
+  "priority": "MEDIUM",
+  "impact_scope": "Global Fleet"
+}

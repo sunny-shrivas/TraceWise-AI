@@ -1,0 +1,82 @@
+[
+    {
+        "component_id": "COMP-001",
+        "name": "Battery Pack",
+        "category": "Electrical",
+        "description": "Main lithium-ion battery pack",
+        "owner": "Electrical Team",
+        "criticality": "High"
+    },
+    {
+        "component_id": "COMP-002",
+        "name": "BMS Controller",
+        "category": "Electronics",
+        "description": "Battery Management System controller",
+        "owner": "Embedded Team",
+        "criticality": "High"
+    },
+    {
+        "component_id": "COMP-003",
+        "name": "Temperature Sensor",
+        "category": "Sensor",
+        "description": "Battery temperature monitoring",
+        "owner": "Electrical Team",
+        "criticality": "High"
+    },
+    {
+        "component_id": "COMP-004",
+        "name": "Current Sensor",
+        "category": "Sensor",
+        "description": "Battery current measurement",
+        "owner": "Electrical Team",
+        "criticality": "High"
+    },
+    {
+        "component_id": "COMP-005",
+        "name": "Power PCB",
+        "category": "Electronics",
+        "description": "Power distribution PCB",
+        "owner": "Hardware Team",
+        "criticality": "High"
+    },
+    {
+        "component_id": "COMP-006",
+        "name": "Cooling Fan",
+        "category": "Mechanical",
+        "description": "Battery cooling system",
+        "owner": "Mechanical Team",
+        "criticality": "Medium"
+    },
+    {
+        "component_id": "COMP-007",
+        "name": "Wiring Harness",
+        "category": "Electrical",
+        "description": "Interconnect wiring",
+        "owner": "Electrical Team",
+        "criticality": "Medium"
+    },
+    {
+        "component_id": "COMP-008",
+        "name": "Fuse",
+        "category": "Protection",
+        "description": "Over-current protection",
+        "owner": "Safety Team",
+        "criticality": "High"
+    },
+    {
+        "component_id": "COMP-009",
+        "name": "Charger Interface",
+        "category": "Electrical",
+        "description": "Charging connector interface",
+        "owner": "Electrical Team",
+        "criticality": "Medium"
+    },
+    {
+        "component_id": "COMP-010",
+        "name": "Motor Controller",
+        "category": "Electronics",
+        "description": "Motor drive controller",
+        "owner": "Controls Team",
+        "criticality": "High"
+    }
+]

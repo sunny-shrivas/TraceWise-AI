@@ -1,0 +1,3002 @@
+{
+  "THERMAL_NODE_001": {
+    "connected_components": [
+      "THERMAL_NODE_212",
+      "THERMAL_NODE_190",
+      "THERMAL_NODE_178",
+      "THERMAL_NODE_104",
+      "THERMAL_NODE_105"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_002": {
+    "connected_components": [
+      "THERMAL_NODE_204",
+      "THERMAL_NODE_223",
+      "THERMAL_NODE_5",
+      "THERMAL_NODE_231",
+      "THERMAL_NODE_55"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_003": {
+    "connected_components": [
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_73",
+      "THERMAL_NODE_44",
+      "THERMAL_NODE_73",
+      "THERMAL_NODE_69"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_004": {
+    "connected_components": [
+      "THERMAL_NODE_198",
+      "THERMAL_NODE_199",
+      "THERMAL_NODE_184",
+      "THERMAL_NODE_54",
+      "THERMAL_NODE_109"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_005": {
+    "connected_components": [
+      "THERMAL_NODE_66",
+      "THERMAL_NODE_98",
+      "THERMAL_NODE_163",
+      "THERMAL_NODE_142",
+      "THERMAL_NODE_185"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_006": {
+    "connected_components": [
+      "THERMAL_NODE_131",
+      "THERMAL_NODE_91",
+      "THERMAL_NODE_50",
+      "THERMAL_NODE_95",
+      "THERMAL_NODE_125"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_007": {
+    "connected_components": [
+      "THERMAL_NODE_113",
+      "THERMAL_NODE_196",
+      "THERMAL_NODE_57",
+      "THERMAL_NODE_177",
+      "THERMAL_NODE_157"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_008": {
+    "connected_components": [
+      "THERMAL_NODE_236",
+      "THERMAL_NODE_138",
+      "THERMAL_NODE_195",
+      "THERMAL_NODE_66",
+      "THERMAL_NODE_14"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_009": {
+    "connected_components": [
+      "THERMAL_NODE_199",
+      "THERMAL_NODE_219",
+      "THERMAL_NODE_235",
+      "THERMAL_NODE_22",
+      "THERMAL_NODE_227"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_010": {
+    "connected_components": [
+      "THERMAL_NODE_149",
+      "THERMAL_NODE_45",
+      "THERMAL_NODE_170",
+      "THERMAL_NODE_47",
+      "THERMAL_NODE_157"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_011": {
+    "connected_components": [
+      "THERMAL_NODE_100",
+      "THERMAL_NODE_183",
+      "THERMAL_NODE_225",
+      "THERMAL_NODE_38",
+      "THERMAL_NODE_121"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_012": {
+    "connected_components": [
+      "THERMAL_NODE_148",
+      "THERMAL_NODE_94",
+      "THERMAL_NODE_30",
+      "THERMAL_NODE_138",
+      "THERMAL_NODE_220"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_013": {
+    "connected_components": [
+      "THERMAL_NODE_222",
+      "THERMAL_NODE_27",
+      "THERMAL_NODE_200",
+      "THERMAL_NODE_61",
+      "THERMAL_NODE_225"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_014": {
+    "connected_components": [
+      "THERMAL_NODE_242",
+      "THERMAL_NODE_86",
+      "THERMAL_NODE_241",
+      "THERMAL_NODE_241",
+      "THERMAL_NODE_248"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_015": {
+    "connected_components": [
+      "THERMAL_NODE_48",
+      "THERMAL_NODE_182",
+      "THERMAL_NODE_125",
+      "THERMAL_NODE_205",
+      "THERMAL_NODE_106"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_016": {
+    "connected_components": [
+      "THERMAL_NODE_111",
+      "THERMAL_NODE_101",
+      "THERMAL_NODE_227",
+      "THERMAL_NODE_84",
+      "THERMAL_NODE_35"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_017": {
+    "connected_components": [
+      "THERMAL_NODE_169",
+      "THERMAL_NODE_119",
+      "THERMAL_NODE_214",
+      "THERMAL_NODE_35",
+      "THERMAL_NODE_111"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_018": {
+    "connected_components": [
+      "THERMAL_NODE_197",
+      "THERMAL_NODE_167",
+      "THERMAL_NODE_17",
+      "THERMAL_NODE_232",
+      "THERMAL_NODE_146"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_019": {
+    "connected_components": [
+      "THERMAL_NODE_75",
+      "THERMAL_NODE_159",
+      "THERMAL_NODE_250",
+      "THERMAL_NODE_125",
+      "THERMAL_NODE_225"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_020": {
+    "connected_components": [
+      "THERMAL_NODE_226",
+      "THERMAL_NODE_59",
+      "THERMAL_NODE_160",
+      "THERMAL_NODE_28",
+      "THERMAL_NODE_189"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_021": {
+    "connected_components": [
+      "THERMAL_NODE_37",
+      "THERMAL_NODE_44",
+      "THERMAL_NODE_115",
+      "THERMAL_NODE_99",
+      "THERMAL_NODE_131"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_022": {
+    "connected_components": [
+      "THERMAL_NODE_239",
+      "THERMAL_NODE_125",
+      "THERMAL_NODE_60",
+      "THERMAL_NODE_165",
+      "THERMAL_NODE_144"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_023": {
+    "connected_components": [
+      "THERMAL_NODE_156",
+      "THERMAL_NODE_89",
+      "THERMAL_NODE_71",
+      "THERMAL_NODE_124",
+      "THERMAL_NODE_136"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_024": {
+    "connected_components": [
+      "THERMAL_NODE_148",
+      "THERMAL_NODE_173",
+      "THERMAL_NODE_50",
+      "THERMAL_NODE_235",
+      "THERMAL_NODE_13"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_025": {
+    "connected_components": [
+      "THERMAL_NODE_156",
+      "THERMAL_NODE_161",
+      "THERMAL_NODE_26",
+      "THERMAL_NODE_191",
+      "THERMAL_NODE_208"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_026": {
+    "connected_components": [
+      "THERMAL_NODE_111",
+      "THERMAL_NODE_181",
+      "THERMAL_NODE_174",
+      "THERMAL_NODE_209",
+      "THERMAL_NODE_220"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_027": {
+    "connected_components": [
+      "THERMAL_NODE_36",
+      "THERMAL_NODE_131",
+      "THERMAL_NODE_196",
+      "THERMAL_NODE_126",
+      "THERMAL_NODE_169"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_028": {
+    "connected_components": [
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_41",
+      "THERMAL_NODE_7",
+      "THERMAL_NODE_112",
+      "THERMAL_NODE_183"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_029": {
+    "connected_components": [
+      "THERMAL_NODE_69",
+      "THERMAL_NODE_41",
+      "THERMAL_NODE_229",
+      "THERMAL_NODE_87",
+      "THERMAL_NODE_138"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_030": {
+    "connected_components": [
+      "THERMAL_NODE_136",
+      "THERMAL_NODE_138",
+      "THERMAL_NODE_77",
+      "THERMAL_NODE_40",
+      "THERMAL_NODE_162"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_031": {
+    "connected_components": [
+      "THERMAL_NODE_67",
+      "THERMAL_NODE_201",
+      "THERMAL_NODE_203",
+      "THERMAL_NODE_225",
+      "THERMAL_NODE_30"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_032": {
+    "connected_components": [
+      "THERMAL_NODE_30",
+      "THERMAL_NODE_213",
+      "THERMAL_NODE_153",
+      "THERMAL_NODE_167",
+      "THERMAL_NODE_16"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_033": {
+    "connected_components": [
+      "THERMAL_NODE_1",
+      "THERMAL_NODE_64",
+      "THERMAL_NODE_34",
+      "THERMAL_NODE_141",
+      "THERMAL_NODE_115"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_034": {
+    "connected_components": [
+      "THERMAL_NODE_3",
+      "THERMAL_NODE_204",
+      "THERMAL_NODE_150",
+      "THERMAL_NODE_37",
+      "THERMAL_NODE_146"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_035": {
+    "connected_components": [
+      "THERMAL_NODE_170",
+      "THERMAL_NODE_48",
+      "THERMAL_NODE_93",
+      "THERMAL_NODE_121",
+      "THERMAL_NODE_206"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_036": {
+    "connected_components": [
+      "THERMAL_NODE_50",
+      "THERMAL_NODE_162",
+      "THERMAL_NODE_235",
+      "THERMAL_NODE_248",
+      "THERMAL_NODE_61"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_037": {
+    "connected_components": [
+      "THERMAL_NODE_41",
+      "THERMAL_NODE_112",
+      "THERMAL_NODE_206",
+      "THERMAL_NODE_197",
+      "THERMAL_NODE_44"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_038": {
+    "connected_components": [
+      "THERMAL_NODE_233",
+      "THERMAL_NODE_66",
+      "THERMAL_NODE_163",
+      "THERMAL_NODE_79",
+      "THERMAL_NODE_152"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_039": {
+    "connected_components": [
+      "THERMAL_NODE_173",
+      "THERMAL_NODE_149",
+      "THERMAL_NODE_67",
+      "THERMAL_NODE_177",
+      "THERMAL_NODE_163"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_040": {
+    "connected_components": [
+      "THERMAL_NODE_84",
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_135",
+      "THERMAL_NODE_67",
+      "THERMAL_NODE_135"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_041": {
+    "connected_components": [
+      "THERMAL_NODE_157",
+      "THERMAL_NODE_74",
+      "THERMAL_NODE_83",
+      "THERMAL_NODE_154",
+      "THERMAL_NODE_178"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_042": {
+    "connected_components": [
+      "THERMAL_NODE_147",
+      "THERMAL_NODE_203",
+      "THERMAL_NODE_154",
+      "THERMAL_NODE_107",
+      "THERMAL_NODE_153"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_043": {
+    "connected_components": [
+      "THERMAL_NODE_47",
+      "THERMAL_NODE_55",
+      "THERMAL_NODE_125",
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_32"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_044": {
+    "connected_components": [
+      "THERMAL_NODE_207",
+      "THERMAL_NODE_201",
+      "THERMAL_NODE_10",
+      "THERMAL_NODE_95",
+      "THERMAL_NODE_224"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_045": {
+    "connected_components": [
+      "THERMAL_NODE_13",
+      "THERMAL_NODE_110",
+      "THERMAL_NODE_218",
+      "THERMAL_NODE_205",
+      "THERMAL_NODE_168"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_046": {
+    "connected_components": [
+      "THERMAL_NODE_79",
+      "THERMAL_NODE_247",
+      "THERMAL_NODE_245",
+      "THERMAL_NODE_216",
+      "THERMAL_NODE_241"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_047": {
+    "connected_components": [
+      "THERMAL_NODE_198",
+      "THERMAL_NODE_44",
+      "THERMAL_NODE_236",
+      "THERMAL_NODE_120",
+      "THERMAL_NODE_220"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_048": {
+    "connected_components": [
+      "THERMAL_NODE_30",
+      "THERMAL_NODE_108",
+      "THERMAL_NODE_246",
+      "THERMAL_NODE_176",
+      "THERMAL_NODE_28"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_049": {
+    "connected_components": [
+      "THERMAL_NODE_108",
+      "THERMAL_NODE_29",
+      "THERMAL_NODE_157",
+      "THERMAL_NODE_20",
+      "THERMAL_NODE_178"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_050": {
+    "connected_components": [
+      "THERMAL_NODE_93",
+      "THERMAL_NODE_49",
+      "THERMAL_NODE_145",
+      "THERMAL_NODE_147",
+      "THERMAL_NODE_28"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_051": {
+    "connected_components": [
+      "THERMAL_NODE_150",
+      "THERMAL_NODE_33",
+      "THERMAL_NODE_204",
+      "THERMAL_NODE_182",
+      "THERMAL_NODE_61"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_052": {
+    "connected_components": [
+      "THERMAL_NODE_133",
+      "THERMAL_NODE_226",
+      "THERMAL_NODE_191",
+      "THERMAL_NODE_152",
+      "THERMAL_NODE_188"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_053": {
+    "connected_components": [
+      "THERMAL_NODE_89",
+      "THERMAL_NODE_127",
+      "THERMAL_NODE_243",
+      "THERMAL_NODE_86",
+      "THERMAL_NODE_202"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_054": {
+    "connected_components": [
+      "THERMAL_NODE_244",
+      "THERMAL_NODE_225",
+      "THERMAL_NODE_29",
+      "THERMAL_NODE_35",
+      "THERMAL_NODE_74"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_055": {
+    "connected_components": [
+      "THERMAL_NODE_224",
+      "THERMAL_NODE_130",
+      "THERMAL_NODE_186",
+      "THERMAL_NODE_36",
+      "THERMAL_NODE_209"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_056": {
+    "connected_components": [
+      "THERMAL_NODE_248",
+      "THERMAL_NODE_141",
+      "THERMAL_NODE_17",
+      "THERMAL_NODE_41",
+      "THERMAL_NODE_97"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_057": {
+    "connected_components": [
+      "THERMAL_NODE_41",
+      "THERMAL_NODE_227",
+      "THERMAL_NODE_48",
+      "THERMAL_NODE_196",
+      "THERMAL_NODE_189"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_058": {
+    "connected_components": [
+      "THERMAL_NODE_241",
+      "THERMAL_NODE_74",
+      "THERMAL_NODE_245",
+      "THERMAL_NODE_150",
+      "THERMAL_NODE_5"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_059": {
+    "connected_components": [
+      "THERMAL_NODE_205",
+      "THERMAL_NODE_140",
+      "THERMAL_NODE_177",
+      "THERMAL_NODE_107",
+      "THERMAL_NODE_222"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_060": {
+    "connected_components": [
+      "THERMAL_NODE_11",
+      "THERMAL_NODE_243",
+      "THERMAL_NODE_127",
+      "THERMAL_NODE_116",
+      "THERMAL_NODE_207"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_061": {
+    "connected_components": [
+      "THERMAL_NODE_205",
+      "THERMAL_NODE_26",
+      "THERMAL_NODE_139",
+      "THERMAL_NODE_240",
+      "THERMAL_NODE_220"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_062": {
+    "connected_components": [
+      "THERMAL_NODE_236",
+      "THERMAL_NODE_49",
+      "THERMAL_NODE_14",
+      "THERMAL_NODE_24",
+      "THERMAL_NODE_22"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_063": {
+    "connected_components": [
+      "THERMAL_NODE_189",
+      "THERMAL_NODE_39",
+      "THERMAL_NODE_169",
+      "THERMAL_NODE_192",
+      "THERMAL_NODE_125"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_064": {
+    "connected_components": [
+      "THERMAL_NODE_6",
+      "THERMAL_NODE_179",
+      "THERMAL_NODE_6",
+      "THERMAL_NODE_238",
+      "THERMAL_NODE_192"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_065": {
+    "connected_components": [
+      "THERMAL_NODE_86",
+      "THERMAL_NODE_46",
+      "THERMAL_NODE_175",
+      "THERMAL_NODE_230",
+      "THERMAL_NODE_218"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_066": {
+    "connected_components": [
+      "THERMAL_NODE_37",
+      "THERMAL_NODE_170",
+      "THERMAL_NODE_231",
+      "THERMAL_NODE_97",
+      "THERMAL_NODE_173"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_067": {
+    "connected_components": [
+      "THERMAL_NODE_243",
+      "THERMAL_NODE_181",
+      "THERMAL_NODE_56",
+      "THERMAL_NODE_33",
+      "THERMAL_NODE_199"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_068": {
+    "connected_components": [
+      "THERMAL_NODE_44",
+      "THERMAL_NODE_228",
+      "THERMAL_NODE_167",
+      "THERMAL_NODE_198",
+      "THERMAL_NODE_117"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_069": {
+    "connected_components": [
+      "THERMAL_NODE_202",
+      "THERMAL_NODE_91",
+      "THERMAL_NODE_75",
+      "THERMAL_NODE_94",
+      "THERMAL_NODE_29"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_070": {
+    "connected_components": [
+      "THERMAL_NODE_33",
+      "THERMAL_NODE_173",
+      "THERMAL_NODE_213",
+      "THERMAL_NODE_142",
+      "THERMAL_NODE_78"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_071": {
+    "connected_components": [
+      "THERMAL_NODE_231",
+      "THERMAL_NODE_35",
+      "THERMAL_NODE_26",
+      "THERMAL_NODE_38",
+      "THERMAL_NODE_111"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_072": {
+    "connected_components": [
+      "THERMAL_NODE_15",
+      "THERMAL_NODE_130",
+      "THERMAL_NODE_142",
+      "THERMAL_NODE_112",
+      "THERMAL_NODE_31"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_073": {
+    "connected_components": [
+      "THERMAL_NODE_186",
+      "THERMAL_NODE_165",
+      "THERMAL_NODE_74",
+      "THERMAL_NODE_248",
+      "THERMAL_NODE_105"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_074": {
+    "connected_components": [
+      "THERMAL_NODE_7",
+      "THERMAL_NODE_206",
+      "THERMAL_NODE_2",
+      "THERMAL_NODE_128",
+      "THERMAL_NODE_207"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_075": {
+    "connected_components": [
+      "THERMAL_NODE_90",
+      "THERMAL_NODE_231",
+      "THERMAL_NODE_20",
+      "THERMAL_NODE_220",
+      "THERMAL_NODE_83"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_076": {
+    "connected_components": [
+      "THERMAL_NODE_113",
+      "THERMAL_NODE_4",
+      "THERMAL_NODE_11",
+      "THERMAL_NODE_12",
+      "THERMAL_NODE_164"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_077": {
+    "connected_components": [
+      "THERMAL_NODE_119",
+      "THERMAL_NODE_44",
+      "THERMAL_NODE_39",
+      "THERMAL_NODE_110",
+      "THERMAL_NODE_151"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_078": {
+    "connected_components": [
+      "THERMAL_NODE_19",
+      "THERMAL_NODE_209",
+      "THERMAL_NODE_141",
+      "THERMAL_NODE_179",
+      "THERMAL_NODE_134"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_079": {
+    "connected_components": [
+      "THERMAL_NODE_84",
+      "THERMAL_NODE_125",
+      "THERMAL_NODE_178",
+      "THERMAL_NODE_117",
+      "THERMAL_NODE_198"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_080": {
+    "connected_components": [
+      "THERMAL_NODE_5",
+      "THERMAL_NODE_188",
+      "THERMAL_NODE_184",
+      "THERMAL_NODE_142",
+      "THERMAL_NODE_133"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_081": {
+    "connected_components": [
+      "THERMAL_NODE_233",
+      "THERMAL_NODE_67",
+      "THERMAL_NODE_164",
+      "THERMAL_NODE_137",
+      "THERMAL_NODE_135"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_082": {
+    "connected_components": [
+      "THERMAL_NODE_55",
+      "THERMAL_NODE_48",
+      "THERMAL_NODE_140",
+      "THERMAL_NODE_24",
+      "THERMAL_NODE_250"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_083": {
+    "connected_components": [
+      "THERMAL_NODE_34",
+      "THERMAL_NODE_112",
+      "THERMAL_NODE_132",
+      "THERMAL_NODE_67",
+      "THERMAL_NODE_235"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_084": {
+    "connected_components": [
+      "THERMAL_NODE_229",
+      "THERMAL_NODE_116",
+      "THERMAL_NODE_14",
+      "THERMAL_NODE_129",
+      "THERMAL_NODE_181"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_085": {
+    "connected_components": [
+      "THERMAL_NODE_156",
+      "THERMAL_NODE_217",
+      "THERMAL_NODE_30",
+      "THERMAL_NODE_80",
+      "THERMAL_NODE_12"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_086": {
+    "connected_components": [
+      "THERMAL_NODE_220",
+      "THERMAL_NODE_150",
+      "THERMAL_NODE_131",
+      "THERMAL_NODE_74",
+      "THERMAL_NODE_182"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_087": {
+    "connected_components": [
+      "THERMAL_NODE_38",
+      "THERMAL_NODE_99",
+      "THERMAL_NODE_191",
+      "THERMAL_NODE_136",
+      "THERMAL_NODE_5"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_088": {
+    "connected_components": [
+      "THERMAL_NODE_42",
+      "THERMAL_NODE_84",
+      "THERMAL_NODE_8",
+      "THERMAL_NODE_170",
+      "THERMAL_NODE_94"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_089": {
+    "connected_components": [
+      "THERMAL_NODE_146",
+      "THERMAL_NODE_39",
+      "THERMAL_NODE_220",
+      "THERMAL_NODE_226",
+      "THERMAL_NODE_232"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_090": {
+    "connected_components": [
+      "THERMAL_NODE_14",
+      "THERMAL_NODE_30",
+      "THERMAL_NODE_100",
+      "THERMAL_NODE_185",
+      "THERMAL_NODE_162"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_091": {
+    "connected_components": [
+      "THERMAL_NODE_232",
+      "THERMAL_NODE_77",
+      "THERMAL_NODE_125",
+      "THERMAL_NODE_71",
+      "THERMAL_NODE_222"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_092": {
+    "connected_components": [
+      "THERMAL_NODE_221",
+      "THERMAL_NODE_147",
+      "THERMAL_NODE_237",
+      "THERMAL_NODE_218",
+      "THERMAL_NODE_109"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_093": {
+    "connected_components": [
+      "THERMAL_NODE_76",
+      "THERMAL_NODE_192",
+      "THERMAL_NODE_225",
+      "THERMAL_NODE_166",
+      "THERMAL_NODE_41"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_094": {
+    "connected_components": [
+      "THERMAL_NODE_104",
+      "THERMAL_NODE_106",
+      "THERMAL_NODE_243",
+      "THERMAL_NODE_11",
+      "THERMAL_NODE_30"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_095": {
+    "connected_components": [
+      "THERMAL_NODE_186",
+      "THERMAL_NODE_45",
+      "THERMAL_NODE_64",
+      "THERMAL_NODE_27",
+      "THERMAL_NODE_176"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_096": {
+    "connected_components": [
+      "THERMAL_NODE_68",
+      "THERMAL_NODE_56",
+      "THERMAL_NODE_43",
+      "THERMAL_NODE_46",
+      "THERMAL_NODE_50"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_097": {
+    "connected_components": [
+      "THERMAL_NODE_1",
+      "THERMAL_NODE_45",
+      "THERMAL_NODE_89",
+      "THERMAL_NODE_201",
+      "THERMAL_NODE_95"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_098": {
+    "connected_components": [
+      "THERMAL_NODE_239",
+      "THERMAL_NODE_63",
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_1",
+      "THERMAL_NODE_150"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_099": {
+    "connected_components": [
+      "THERMAL_NODE_87",
+      "THERMAL_NODE_42",
+      "THERMAL_NODE_87",
+      "THERMAL_NODE_120",
+      "THERMAL_NODE_210"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_100": {
+    "connected_components": [
+      "THERMAL_NODE_89",
+      "THERMAL_NODE_149",
+      "THERMAL_NODE_149",
+      "THERMAL_NODE_81",
+      "THERMAL_NODE_182"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_101": {
+    "connected_components": [
+      "THERMAL_NODE_113",
+      "THERMAL_NODE_78",
+      "THERMAL_NODE_16",
+      "THERMAL_NODE_192",
+      "THERMAL_NODE_67"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_102": {
+    "connected_components": [
+      "THERMAL_NODE_50",
+      "THERMAL_NODE_7",
+      "THERMAL_NODE_46",
+      "THERMAL_NODE_215",
+      "THERMAL_NODE_244"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_103": {
+    "connected_components": [
+      "THERMAL_NODE_235",
+      "THERMAL_NODE_150",
+      "THERMAL_NODE_65",
+      "THERMAL_NODE_213",
+      "THERMAL_NODE_223"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_104": {
+    "connected_components": [
+      "THERMAL_NODE_134",
+      "THERMAL_NODE_48",
+      "THERMAL_NODE_216",
+      "THERMAL_NODE_240",
+      "THERMAL_NODE_40"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_105": {
+    "connected_components": [
+      "THERMAL_NODE_32",
+      "THERMAL_NODE_158",
+      "THERMAL_NODE_204",
+      "THERMAL_NODE_155",
+      "THERMAL_NODE_232"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_106": {
+    "connected_components": [
+      "THERMAL_NODE_203",
+      "THERMAL_NODE_16",
+      "THERMAL_NODE_4",
+      "THERMAL_NODE_99",
+      "THERMAL_NODE_169"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_107": {
+    "connected_components": [
+      "THERMAL_NODE_230",
+      "THERMAL_NODE_227",
+      "THERMAL_NODE_12",
+      "THERMAL_NODE_166",
+      "THERMAL_NODE_70"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_108": {
+    "connected_components": [
+      "THERMAL_NODE_22",
+      "THERMAL_NODE_7",
+      "THERMAL_NODE_167",
+      "THERMAL_NODE_107",
+      "THERMAL_NODE_36"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_109": {
+    "connected_components": [
+      "THERMAL_NODE_32",
+      "THERMAL_NODE_191",
+      "THERMAL_NODE_13",
+      "THERMAL_NODE_136",
+      "THERMAL_NODE_43"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_110": {
+    "connected_components": [
+      "THERMAL_NODE_55",
+      "THERMAL_NODE_19",
+      "THERMAL_NODE_191",
+      "THERMAL_NODE_55",
+      "THERMAL_NODE_204"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_111": {
+    "connected_components": [
+      "THERMAL_NODE_27",
+      "THERMAL_NODE_230",
+      "THERMAL_NODE_133",
+      "THERMAL_NODE_44",
+      "THERMAL_NODE_171"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_112": {
+    "connected_components": [
+      "THERMAL_NODE_33",
+      "THERMAL_NODE_117",
+      "THERMAL_NODE_209",
+      "THERMAL_NODE_131",
+      "THERMAL_NODE_189"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_113": {
+    "connected_components": [
+      "THERMAL_NODE_159",
+      "THERMAL_NODE_138",
+      "THERMAL_NODE_116",
+      "THERMAL_NODE_166",
+      "THERMAL_NODE_133"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_114": {
+    "connected_components": [
+      "THERMAL_NODE_167",
+      "THERMAL_NODE_224",
+      "THERMAL_NODE_219",
+      "THERMAL_NODE_14",
+      "THERMAL_NODE_12"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_115": {
+    "connected_components": [
+      "THERMAL_NODE_81",
+      "THERMAL_NODE_164",
+      "THERMAL_NODE_182",
+      "THERMAL_NODE_47",
+      "THERMAL_NODE_226"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_116": {
+    "connected_components": [
+      "THERMAL_NODE_8",
+      "THERMAL_NODE_205",
+      "THERMAL_NODE_104",
+      "THERMAL_NODE_120",
+      "THERMAL_NODE_79"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_117": {
+    "connected_components": [
+      "THERMAL_NODE_213",
+      "THERMAL_NODE_46",
+      "THERMAL_NODE_231",
+      "THERMAL_NODE_37",
+      "THERMAL_NODE_8"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_118": {
+    "connected_components": [
+      "THERMAL_NODE_238",
+      "THERMAL_NODE_26",
+      "THERMAL_NODE_248",
+      "THERMAL_NODE_131",
+      "THERMAL_NODE_9"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_119": {
+    "connected_components": [
+      "THERMAL_NODE_245",
+      "THERMAL_NODE_68",
+      "THERMAL_NODE_207",
+      "THERMAL_NODE_78",
+      "THERMAL_NODE_168"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_120": {
+    "connected_components": [
+      "THERMAL_NODE_248",
+      "THERMAL_NODE_114",
+      "THERMAL_NODE_169",
+      "THERMAL_NODE_112",
+      "THERMAL_NODE_128"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_121": {
+    "connected_components": [
+      "THERMAL_NODE_66",
+      "THERMAL_NODE_231",
+      "THERMAL_NODE_185",
+      "THERMAL_NODE_41",
+      "THERMAL_NODE_101"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_122": {
+    "connected_components": [
+      "THERMAL_NODE_124",
+      "THERMAL_NODE_222",
+      "THERMAL_NODE_136",
+      "THERMAL_NODE_168",
+      "THERMAL_NODE_100"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_123": {
+    "connected_components": [
+      "THERMAL_NODE_88",
+      "THERMAL_NODE_137",
+      "THERMAL_NODE_25",
+      "THERMAL_NODE_181",
+      "THERMAL_NODE_191"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_124": {
+    "connected_components": [
+      "THERMAL_NODE_52",
+      "THERMAL_NODE_112",
+      "THERMAL_NODE_228",
+      "THERMAL_NODE_64",
+      "THERMAL_NODE_112"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_125": {
+    "connected_components": [
+      "THERMAL_NODE_1",
+      "THERMAL_NODE_131",
+      "THERMAL_NODE_18",
+      "THERMAL_NODE_224",
+      "THERMAL_NODE_136"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_126": {
+    "connected_components": [
+      "THERMAL_NODE_185",
+      "THERMAL_NODE_72",
+      "THERMAL_NODE_132",
+      "THERMAL_NODE_225",
+      "THERMAL_NODE_99"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_127": {
+    "connected_components": [
+      "THERMAL_NODE_47",
+      "THERMAL_NODE_247",
+      "THERMAL_NODE_2",
+      "THERMAL_NODE_184",
+      "THERMAL_NODE_178"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_128": {
+    "connected_components": [
+      "THERMAL_NODE_108",
+      "THERMAL_NODE_128",
+      "THERMAL_NODE_200",
+      "THERMAL_NODE_26",
+      "THERMAL_NODE_102"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_129": {
+    "connected_components": [
+      "THERMAL_NODE_63",
+      "THERMAL_NODE_187",
+      "THERMAL_NODE_64",
+      "THERMAL_NODE_168",
+      "THERMAL_NODE_208"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_130": {
+    "connected_components": [
+      "THERMAL_NODE_27",
+      "THERMAL_NODE_64",
+      "THERMAL_NODE_241",
+      "THERMAL_NODE_12",
+      "THERMAL_NODE_95"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_131": {
+    "connected_components": [
+      "THERMAL_NODE_224",
+      "THERMAL_NODE_49",
+      "THERMAL_NODE_24",
+      "THERMAL_NODE_213",
+      "THERMAL_NODE_235"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_132": {
+    "connected_components": [
+      "THERMAL_NODE_27",
+      "THERMAL_NODE_92",
+      "THERMAL_NODE_47",
+      "THERMAL_NODE_77",
+      "THERMAL_NODE_8"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_133": {
+    "connected_components": [
+      "THERMAL_NODE_134",
+      "THERMAL_NODE_91",
+      "THERMAL_NODE_142",
+      "THERMAL_NODE_164",
+      "THERMAL_NODE_143"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_134": {
+    "connected_components": [
+      "THERMAL_NODE_180",
+      "THERMAL_NODE_209",
+      "THERMAL_NODE_199",
+      "THERMAL_NODE_131",
+      "THERMAL_NODE_86"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_135": {
+    "connected_components": [
+      "THERMAL_NODE_151",
+      "THERMAL_NODE_103",
+      "THERMAL_NODE_93",
+      "THERMAL_NODE_132",
+      "THERMAL_NODE_165"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_136": {
+    "connected_components": [
+      "THERMAL_NODE_14",
+      "THERMAL_NODE_34",
+      "THERMAL_NODE_112",
+      "THERMAL_NODE_39",
+      "THERMAL_NODE_75"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_137": {
+    "connected_components": [
+      "THERMAL_NODE_47",
+      "THERMAL_NODE_32",
+      "THERMAL_NODE_39",
+      "THERMAL_NODE_58",
+      "THERMAL_NODE_29"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_138": {
+    "connected_components": [
+      "THERMAL_NODE_233",
+      "THERMAL_NODE_193",
+      "THERMAL_NODE_183",
+      "THERMAL_NODE_193",
+      "THERMAL_NODE_206"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_139": {
+    "connected_components": [
+      "THERMAL_NODE_201",
+      "THERMAL_NODE_200",
+      "THERMAL_NODE_188",
+      "THERMAL_NODE_23",
+      "THERMAL_NODE_151"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_140": {
+    "connected_components": [
+      "THERMAL_NODE_223",
+      "THERMAL_NODE_119",
+      "THERMAL_NODE_84",
+      "THERMAL_NODE_56",
+      "THERMAL_NODE_21"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_141": {
+    "connected_components": [
+      "THERMAL_NODE_151",
+      "THERMAL_NODE_146",
+      "THERMAL_NODE_180",
+      "THERMAL_NODE_151",
+      "THERMAL_NODE_50"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_142": {
+    "connected_components": [
+      "THERMAL_NODE_70",
+      "THERMAL_NODE_138",
+      "THERMAL_NODE_6",
+      "THERMAL_NODE_116",
+      "THERMAL_NODE_76"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_143": {
+    "connected_components": [
+      "THERMAL_NODE_186",
+      "THERMAL_NODE_110",
+      "THERMAL_NODE_94",
+      "THERMAL_NODE_167",
+      "THERMAL_NODE_187"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_144": {
+    "connected_components": [
+      "THERMAL_NODE_141",
+      "THERMAL_NODE_87",
+      "THERMAL_NODE_35",
+      "THERMAL_NODE_73",
+      "THERMAL_NODE_23"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_145": {
+    "connected_components": [
+      "THERMAL_NODE_145",
+      "THERMAL_NODE_30",
+      "THERMAL_NODE_104",
+      "THERMAL_NODE_87",
+      "THERMAL_NODE_9"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_146": {
+    "connected_components": [
+      "THERMAL_NODE_127",
+      "THERMAL_NODE_145",
+      "THERMAL_NODE_95",
+      "THERMAL_NODE_211",
+      "THERMAL_NODE_73"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_147": {
+    "connected_components": [
+      "THERMAL_NODE_132",
+      "THERMAL_NODE_172",
+      "THERMAL_NODE_186",
+      "THERMAL_NODE_238",
+      "THERMAL_NODE_189"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_148": {
+    "connected_components": [
+      "THERMAL_NODE_84",
+      "THERMAL_NODE_21",
+      "THERMAL_NODE_56",
+      "THERMAL_NODE_32",
+      "THERMAL_NODE_117"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_149": {
+    "connected_components": [
+      "THERMAL_NODE_67",
+      "THERMAL_NODE_245",
+      "THERMAL_NODE_167",
+      "THERMAL_NODE_92",
+      "THERMAL_NODE_5"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_150": {
+    "connected_components": [
+      "THERMAL_NODE_55",
+      "THERMAL_NODE_95",
+      "THERMAL_NODE_37",
+      "THERMAL_NODE_188",
+      "THERMAL_NODE_49"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_151": {
+    "connected_components": [
+      "THERMAL_NODE_139",
+      "THERMAL_NODE_53",
+      "THERMAL_NODE_140",
+      "THERMAL_NODE_65",
+      "THERMAL_NODE_210"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_152": {
+    "connected_components": [
+      "THERMAL_NODE_244",
+      "THERMAL_NODE_166",
+      "THERMAL_NODE_16",
+      "THERMAL_NODE_210",
+      "THERMAL_NODE_27"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_153": {
+    "connected_components": [
+      "THERMAL_NODE_100",
+      "THERMAL_NODE_120",
+      "THERMAL_NODE_77",
+      "THERMAL_NODE_218",
+      "THERMAL_NODE_188"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_154": {
+    "connected_components": [
+      "THERMAL_NODE_123",
+      "THERMAL_NODE_108",
+      "THERMAL_NODE_136",
+      "THERMAL_NODE_4",
+      "THERMAL_NODE_135"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_155": {
+    "connected_components": [
+      "THERMAL_NODE_143",
+      "THERMAL_NODE_238",
+      "THERMAL_NODE_156",
+      "THERMAL_NODE_33",
+      "THERMAL_NODE_142"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_156": {
+    "connected_components": [
+      "THERMAL_NODE_107",
+      "THERMAL_NODE_224",
+      "THERMAL_NODE_167",
+      "THERMAL_NODE_108",
+      "THERMAL_NODE_99"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_157": {
+    "connected_components": [
+      "THERMAL_NODE_244",
+      "THERMAL_NODE_12",
+      "THERMAL_NODE_184",
+      "THERMAL_NODE_66",
+      "THERMAL_NODE_157"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_158": {
+    "connected_components": [
+      "THERMAL_NODE_167",
+      "THERMAL_NODE_169",
+      "THERMAL_NODE_117",
+      "THERMAL_NODE_230",
+      "THERMAL_NODE_8"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_159": {
+    "connected_components": [
+      "THERMAL_NODE_233",
+      "THERMAL_NODE_49",
+      "THERMAL_NODE_75",
+      "THERMAL_NODE_126",
+      "THERMAL_NODE_240"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_160": {
+    "connected_components": [
+      "THERMAL_NODE_145",
+      "THERMAL_NODE_186",
+      "THERMAL_NODE_201",
+      "THERMAL_NODE_93",
+      "THERMAL_NODE_201"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_161": {
+    "connected_components": [
+      "THERMAL_NODE_164",
+      "THERMAL_NODE_22",
+      "THERMAL_NODE_106",
+      "THERMAL_NODE_220",
+      "THERMAL_NODE_26"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_162": {
+    "connected_components": [
+      "THERMAL_NODE_179",
+      "THERMAL_NODE_222",
+      "THERMAL_NODE_183",
+      "THERMAL_NODE_70",
+      "THERMAL_NODE_75"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_163": {
+    "connected_components": [
+      "THERMAL_NODE_158",
+      "THERMAL_NODE_185",
+      "THERMAL_NODE_62",
+      "THERMAL_NODE_28",
+      "THERMAL_NODE_145"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_164": {
+    "connected_components": [
+      "THERMAL_NODE_233",
+      "THERMAL_NODE_228",
+      "THERMAL_NODE_178",
+      "THERMAL_NODE_160",
+      "THERMAL_NODE_90"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_165": {
+    "connected_components": [
+      "THERMAL_NODE_219",
+      "THERMAL_NODE_177",
+      "THERMAL_NODE_247",
+      "THERMAL_NODE_175",
+      "THERMAL_NODE_156"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_166": {
+    "connected_components": [
+      "THERMAL_NODE_133",
+      "THERMAL_NODE_136",
+      "THERMAL_NODE_201",
+      "THERMAL_NODE_123",
+      "THERMAL_NODE_20"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_167": {
+    "connected_components": [
+      "THERMAL_NODE_231",
+      "THERMAL_NODE_150",
+      "THERMAL_NODE_23",
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_6"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_168": {
+    "connected_components": [
+      "THERMAL_NODE_47",
+      "THERMAL_NODE_60",
+      "THERMAL_NODE_189",
+      "THERMAL_NODE_183",
+      "THERMAL_NODE_87"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_169": {
+    "connected_components": [
+      "THERMAL_NODE_41",
+      "THERMAL_NODE_64",
+      "THERMAL_NODE_133",
+      "THERMAL_NODE_71",
+      "THERMAL_NODE_14"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_170": {
+    "connected_components": [
+      "THERMAL_NODE_106",
+      "THERMAL_NODE_89",
+      "THERMAL_NODE_184",
+      "THERMAL_NODE_52",
+      "THERMAL_NODE_168"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_171": {
+    "connected_components": [
+      "THERMAL_NODE_114",
+      "THERMAL_NODE_213",
+      "THERMAL_NODE_100",
+      "THERMAL_NODE_181",
+      "THERMAL_NODE_206"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_172": {
+    "connected_components": [
+      "THERMAL_NODE_71",
+      "THERMAL_NODE_89",
+      "THERMAL_NODE_205",
+      "THERMAL_NODE_85",
+      "THERMAL_NODE_209"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_173": {
+    "connected_components": [
+      "THERMAL_NODE_24",
+      "THERMAL_NODE_13",
+      "THERMAL_NODE_69",
+      "THERMAL_NODE_228",
+      "THERMAL_NODE_135"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_174": {
+    "connected_components": [
+      "THERMAL_NODE_68",
+      "THERMAL_NODE_215",
+      "THERMAL_NODE_35",
+      "THERMAL_NODE_88",
+      "THERMAL_NODE_183"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_175": {
+    "connected_components": [
+      "THERMAL_NODE_66",
+      "THERMAL_NODE_54",
+      "THERMAL_NODE_177",
+      "THERMAL_NODE_85",
+      "THERMAL_NODE_111"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_176": {
+    "connected_components": [
+      "THERMAL_NODE_210",
+      "THERMAL_NODE_152",
+      "THERMAL_NODE_11",
+      "THERMAL_NODE_79",
+      "THERMAL_NODE_24"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_177": {
+    "connected_components": [
+      "THERMAL_NODE_216",
+      "THERMAL_NODE_122",
+      "THERMAL_NODE_241",
+      "THERMAL_NODE_25",
+      "THERMAL_NODE_51"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_178": {
+    "connected_components": [
+      "THERMAL_NODE_182",
+      "THERMAL_NODE_101",
+      "THERMAL_NODE_164",
+      "THERMAL_NODE_196",
+      "THERMAL_NODE_119"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_179": {
+    "connected_components": [
+      "THERMAL_NODE_52",
+      "THERMAL_NODE_167",
+      "THERMAL_NODE_126",
+      "THERMAL_NODE_171",
+      "THERMAL_NODE_129"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_180": {
+    "connected_components": [
+      "THERMAL_NODE_232",
+      "THERMAL_NODE_84",
+      "THERMAL_NODE_174",
+      "THERMAL_NODE_64",
+      "THERMAL_NODE_94"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_181": {
+    "connected_components": [
+      "THERMAL_NODE_202",
+      "THERMAL_NODE_58",
+      "THERMAL_NODE_100",
+      "THERMAL_NODE_183",
+      "THERMAL_NODE_110"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_182": {
+    "connected_components": [
+      "THERMAL_NODE_178",
+      "THERMAL_NODE_60",
+      "THERMAL_NODE_50",
+      "THERMAL_NODE_15",
+      "THERMAL_NODE_147"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_183": {
+    "connected_components": [
+      "THERMAL_NODE_108",
+      "THERMAL_NODE_202",
+      "THERMAL_NODE_146",
+      "THERMAL_NODE_145",
+      "THERMAL_NODE_134"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_184": {
+    "connected_components": [
+      "THERMAL_NODE_241",
+      "THERMAL_NODE_147",
+      "THERMAL_NODE_4",
+      "THERMAL_NODE_120",
+      "THERMAL_NODE_99"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_185": {
+    "connected_components": [
+      "THERMAL_NODE_93",
+      "THERMAL_NODE_209",
+      "THERMAL_NODE_78",
+      "THERMAL_NODE_40",
+      "THERMAL_NODE_229"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_186": {
+    "connected_components": [
+      "THERMAL_NODE_69",
+      "THERMAL_NODE_238",
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_229",
+      "THERMAL_NODE_75"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_187": {
+    "connected_components": [
+      "THERMAL_NODE_230",
+      "THERMAL_NODE_30",
+      "THERMAL_NODE_195",
+      "THERMAL_NODE_127",
+      "THERMAL_NODE_193"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_188": {
+    "connected_components": [
+      "THERMAL_NODE_143",
+      "THERMAL_NODE_141",
+      "THERMAL_NODE_193",
+      "THERMAL_NODE_174",
+      "THERMAL_NODE_21"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_189": {
+    "connected_components": [
+      "THERMAL_NODE_235",
+      "THERMAL_NODE_81",
+      "THERMAL_NODE_174",
+      "THERMAL_NODE_230",
+      "THERMAL_NODE_35"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_190": {
+    "connected_components": [
+      "THERMAL_NODE_14",
+      "THERMAL_NODE_55",
+      "THERMAL_NODE_183",
+      "THERMAL_NODE_136",
+      "THERMAL_NODE_58"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_191": {
+    "connected_components": [
+      "THERMAL_NODE_106",
+      "THERMAL_NODE_35",
+      "THERMAL_NODE_195",
+      "THERMAL_NODE_220",
+      "THERMAL_NODE_87"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_192": {
+    "connected_components": [
+      "THERMAL_NODE_76",
+      "THERMAL_NODE_71",
+      "THERMAL_NODE_143",
+      "THERMAL_NODE_70",
+      "THERMAL_NODE_36"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_193": {
+    "connected_components": [
+      "THERMAL_NODE_180",
+      "THERMAL_NODE_76",
+      "THERMAL_NODE_38",
+      "THERMAL_NODE_110",
+      "THERMAL_NODE_174"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_194": {
+    "connected_components": [
+      "THERMAL_NODE_130",
+      "THERMAL_NODE_68",
+      "THERMAL_NODE_198",
+      "THERMAL_NODE_4",
+      "THERMAL_NODE_223"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_195": {
+    "connected_components": [
+      "THERMAL_NODE_226",
+      "THERMAL_NODE_139",
+      "THERMAL_NODE_4",
+      "THERMAL_NODE_149",
+      "THERMAL_NODE_159"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_196": {
+    "connected_components": [
+      "THERMAL_NODE_196",
+      "THERMAL_NODE_118",
+      "THERMAL_NODE_126",
+      "THERMAL_NODE_22",
+      "THERMAL_NODE_73"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_197": {
+    "connected_components": [
+      "THERMAL_NODE_240",
+      "THERMAL_NODE_105",
+      "THERMAL_NODE_76",
+      "THERMAL_NODE_196",
+      "THERMAL_NODE_1"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_198": {
+    "connected_components": [
+      "THERMAL_NODE_89",
+      "THERMAL_NODE_227",
+      "THERMAL_NODE_61",
+      "THERMAL_NODE_237",
+      "THERMAL_NODE_56"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_199": {
+    "connected_components": [
+      "THERMAL_NODE_201",
+      "THERMAL_NODE_172",
+      "THERMAL_NODE_148",
+      "THERMAL_NODE_248",
+      "THERMAL_NODE_36"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_200": {
+    "connected_components": [
+      "THERMAL_NODE_245",
+      "THERMAL_NODE_121",
+      "THERMAL_NODE_239",
+      "THERMAL_NODE_181",
+      "THERMAL_NODE_135"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_201": {
+    "connected_components": [
+      "THERMAL_NODE_31",
+      "THERMAL_NODE_152",
+      "THERMAL_NODE_44",
+      "THERMAL_NODE_141",
+      "THERMAL_NODE_78"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_202": {
+    "connected_components": [
+      "THERMAL_NODE_201",
+      "THERMAL_NODE_65",
+      "THERMAL_NODE_225",
+      "THERMAL_NODE_20",
+      "THERMAL_NODE_71"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_203": {
+    "connected_components": [
+      "THERMAL_NODE_230",
+      "THERMAL_NODE_49",
+      "THERMAL_NODE_123",
+      "THERMAL_NODE_241",
+      "THERMAL_NODE_121"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_204": {
+    "connected_components": [
+      "THERMAL_NODE_201",
+      "THERMAL_NODE_130",
+      "THERMAL_NODE_238",
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_70"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_205": {
+    "connected_components": [
+      "THERMAL_NODE_45",
+      "THERMAL_NODE_119",
+      "THERMAL_NODE_139",
+      "THERMAL_NODE_40",
+      "THERMAL_NODE_163"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_206": {
+    "connected_components": [
+      "THERMAL_NODE_226",
+      "THERMAL_NODE_63",
+      "THERMAL_NODE_193",
+      "THERMAL_NODE_124",
+      "THERMAL_NODE_72"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_207": {
+    "connected_components": [
+      "THERMAL_NODE_232",
+      "THERMAL_NODE_126",
+      "THERMAL_NODE_36",
+      "THERMAL_NODE_152",
+      "THERMAL_NODE_214"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_208": {
+    "connected_components": [
+      "THERMAL_NODE_209",
+      "THERMAL_NODE_11",
+      "THERMAL_NODE_17",
+      "THERMAL_NODE_163",
+      "THERMAL_NODE_250"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_209": {
+    "connected_components": [
+      "THERMAL_NODE_109",
+      "THERMAL_NODE_175",
+      "THERMAL_NODE_113",
+      "THERMAL_NODE_74",
+      "THERMAL_NODE_83"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_210": {
+    "connected_components": [
+      "THERMAL_NODE_61",
+      "THERMAL_NODE_24",
+      "THERMAL_NODE_29",
+      "THERMAL_NODE_139",
+      "THERMAL_NODE_172"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_211": {
+    "connected_components": [
+      "THERMAL_NODE_151",
+      "THERMAL_NODE_172",
+      "THERMAL_NODE_249",
+      "THERMAL_NODE_144",
+      "THERMAL_NODE_220"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_212": {
+    "connected_components": [
+      "THERMAL_NODE_46",
+      "THERMAL_NODE_97",
+      "THERMAL_NODE_71",
+      "THERMAL_NODE_246",
+      "THERMAL_NODE_168"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_213": {
+    "connected_components": [
+      "THERMAL_NODE_115",
+      "THERMAL_NODE_153",
+      "THERMAL_NODE_106",
+      "THERMAL_NODE_173",
+      "THERMAL_NODE_14"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_214": {
+    "connected_components": [
+      "THERMAL_NODE_115",
+      "THERMAL_NODE_19",
+      "THERMAL_NODE_179",
+      "THERMAL_NODE_174",
+      "THERMAL_NODE_23"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_215": {
+    "connected_components": [
+      "THERMAL_NODE_227",
+      "THERMAL_NODE_41",
+      "THERMAL_NODE_135",
+      "THERMAL_NODE_205",
+      "THERMAL_NODE_133"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_216": {
+    "connected_components": [
+      "THERMAL_NODE_83",
+      "THERMAL_NODE_149",
+      "THERMAL_NODE_228",
+      "THERMAL_NODE_230",
+      "THERMAL_NODE_103"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_217": {
+    "connected_components": [
+      "THERMAL_NODE_210",
+      "THERMAL_NODE_136",
+      "THERMAL_NODE_144",
+      "THERMAL_NODE_118",
+      "THERMAL_NODE_172"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_218": {
+    "connected_components": [
+      "THERMAL_NODE_142",
+      "THERMAL_NODE_38",
+      "THERMAL_NODE_219",
+      "THERMAL_NODE_212",
+      "THERMAL_NODE_205"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_219": {
+    "connected_components": [
+      "THERMAL_NODE_175",
+      "THERMAL_NODE_91",
+      "THERMAL_NODE_235",
+      "THERMAL_NODE_240",
+      "THERMAL_NODE_125"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_220": {
+    "connected_components": [
+      "THERMAL_NODE_169",
+      "THERMAL_NODE_199",
+      "THERMAL_NODE_145",
+      "THERMAL_NODE_51",
+      "THERMAL_NODE_147"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_221": {
+    "connected_components": [
+      "THERMAL_NODE_63",
+      "THERMAL_NODE_216",
+      "THERMAL_NODE_248",
+      "THERMAL_NODE_26",
+      "THERMAL_NODE_210"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_222": {
+    "connected_components": [
+      "THERMAL_NODE_219",
+      "THERMAL_NODE_181",
+      "THERMAL_NODE_246",
+      "THERMAL_NODE_89",
+      "THERMAL_NODE_173"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_223": {
+    "connected_components": [
+      "THERMAL_NODE_29",
+      "THERMAL_NODE_115",
+      "THERMAL_NODE_45",
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_164"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_224": {
+    "connected_components": [
+      "THERMAL_NODE_69",
+      "THERMAL_NODE_103",
+      "THERMAL_NODE_6",
+      "THERMAL_NODE_35",
+      "THERMAL_NODE_5"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_225": {
+    "connected_components": [
+      "THERMAL_NODE_227",
+      "THERMAL_NODE_96",
+      "THERMAL_NODE_153",
+      "THERMAL_NODE_112",
+      "THERMAL_NODE_235"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_226": {
+    "connected_components": [
+      "THERMAL_NODE_55",
+      "THERMAL_NODE_47",
+      "THERMAL_NODE_163",
+      "THERMAL_NODE_37",
+      "THERMAL_NODE_113"
+    ],
+    "connected_documents": [
+      "5_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_227": {
+    "connected_components": [
+      "THERMAL_NODE_188",
+      "THERMAL_NODE_199",
+      "THERMAL_NODE_20",
+      "THERMAL_NODE_63",
+      "THERMAL_NODE_78"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_228": {
+    "connected_components": [
+      "THERMAL_NODE_32",
+      "THERMAL_NODE_15",
+      "THERMAL_NODE_82",
+      "THERMAL_NODE_205",
+      "THERMAL_NODE_132"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_229": {
+    "connected_components": [
+      "THERMAL_NODE_40",
+      "THERMAL_NODE_231",
+      "THERMAL_NODE_223",
+      "THERMAL_NODE_241",
+      "THERMAL_NODE_108"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_230": {
+    "connected_components": [
+      "THERMAL_NODE_200",
+      "THERMAL_NODE_25",
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_13",
+      "THERMAL_NODE_243"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_231": {
+    "connected_components": [
+      "THERMAL_NODE_207",
+      "THERMAL_NODE_39",
+      "THERMAL_NODE_116",
+      "THERMAL_NODE_64",
+      "THERMAL_NODE_153"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_232": {
+    "connected_components": [
+      "THERMAL_NODE_89",
+      "THERMAL_NODE_128",
+      "THERMAL_NODE_194",
+      "THERMAL_NODE_67",
+      "THERMAL_NODE_69"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_233": {
+    "connected_components": [
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_143",
+      "THERMAL_NODE_144",
+      "THERMAL_NODE_198",
+      "THERMAL_NODE_90"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_234": {
+    "connected_components": [
+      "THERMAL_NODE_222",
+      "THERMAL_NODE_80",
+      "THERMAL_NODE_245",
+      "THERMAL_NODE_105",
+      "THERMAL_NODE_208"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_235": {
+    "connected_components": [
+      "THERMAL_NODE_41",
+      "THERMAL_NODE_227",
+      "THERMAL_NODE_138",
+      "THERMAL_NODE_64",
+      "THERMAL_NODE_95"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_236": {
+    "connected_components": [
+      "THERMAL_NODE_159",
+      "THERMAL_NODE_46",
+      "THERMAL_NODE_84",
+      "THERMAL_NODE_113",
+      "THERMAL_NODE_188"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_237": {
+    "connected_components": [
+      "THERMAL_NODE_96",
+      "THERMAL_NODE_237",
+      "THERMAL_NODE_208",
+      "THERMAL_NODE_201",
+      "THERMAL_NODE_162"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_238": {
+    "connected_components": [
+      "THERMAL_NODE_172",
+      "THERMAL_NODE_128",
+      "THERMAL_NODE_189",
+      "THERMAL_NODE_197",
+      "THERMAL_NODE_209"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_239": {
+    "connected_components": [
+      "THERMAL_NODE_27",
+      "THERMAL_NODE_211",
+      "THERMAL_NODE_195",
+      "THERMAL_NODE_171",
+      "THERMAL_NODE_61"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_240": {
+    "connected_components": [
+      "THERMAL_NODE_18",
+      "THERMAL_NODE_23",
+      "THERMAL_NODE_218",
+      "THERMAL_NODE_181",
+      "THERMAL_NODE_10"
+    ],
+    "connected_documents": [
+      "2_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_241": {
+    "connected_components": [
+      "THERMAL_NODE_54",
+      "THERMAL_NODE_142",
+      "THERMAL_NODE_67",
+      "THERMAL_NODE_102",
+      "THERMAL_NODE_193"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_242": {
+    "connected_components": [
+      "THERMAL_NODE_129",
+      "THERMAL_NODE_170",
+      "THERMAL_NODE_187",
+      "THERMAL_NODE_148",
+      "THERMAL_NODE_182"
+    ],
+    "connected_documents": [
+      "1_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_243": {
+    "connected_components": [
+      "THERMAL_NODE_213",
+      "THERMAL_NODE_196",
+      "THERMAL_NODE_76",
+      "THERMAL_NODE_204",
+      "THERMAL_NODE_180"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_244": {
+    "connected_components": [
+      "THERMAL_NODE_129",
+      "THERMAL_NODE_128",
+      "THERMAL_NODE_42",
+      "THERMAL_NODE_160",
+      "THERMAL_NODE_122"
+    ],
+    "connected_documents": [
+      "6_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_245": {
+    "connected_components": [
+      "THERMAL_NODE_20",
+      "THERMAL_NODE_172",
+      "THERMAL_NODE_195",
+      "THERMAL_NODE_173",
+      "THERMAL_NODE_56"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_246": {
+    "connected_components": [
+      "THERMAL_NODE_235",
+      "THERMAL_NODE_87",
+      "THERMAL_NODE_159",
+      "THERMAL_NODE_112",
+      "THERMAL_NODE_39"
+    ],
+    "connected_documents": [
+      "3_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_247": {
+    "connected_components": [
+      "THERMAL_NODE_218",
+      "THERMAL_NODE_82",
+      "THERMAL_NODE_180",
+      "THERMAL_NODE_113",
+      "THERMAL_NODE_239"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_248": {
+    "connected_components": [
+      "THERMAL_NODE_133",
+      "THERMAL_NODE_6",
+      "THERMAL_NODE_87",
+      "THERMAL_NODE_150",
+      "THERMAL_NODE_99"
+    ],
+    "connected_documents": [
+      "8_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_249": {
+    "connected_components": [
+      "THERMAL_NODE_19",
+      "THERMAL_NODE_112",
+      "THERMAL_NODE_83",
+      "THERMAL_NODE_224",
+      "THERMAL_NODE_19"
+    ],
+    "connected_documents": [
+      "4_Document.pdf"
+    ]
+  },
+  "THERMAL_NODE_250": {
+    "connected_components": [
+      "THERMAL_NODE_117",
+      "THERMAL_NODE_198",
+      "THERMAL_NODE_123",
+      "THERMAL_NODE_12",
+      "THERMAL_NODE_229"
+    ],
+    "connected_documents": [
+      "7_Document.pdf"
+    ]
+  }
+}

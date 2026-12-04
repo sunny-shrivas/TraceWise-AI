@@ -1,0 +1,34 @@
+[
+    {
+      "source": "ART-001",
+      "target": "ART-002"
+    },
+    {
+      "source": "ART-002",
+      "target": "ART-003"
+    },
+    {
+      "source": "ART-003",
+      "target": "ART-004"
+    },
+    {
+      "source": "ART-004",
+      "target": "ART-005"
+    },
+    {
+      "source": "ART-005",
+      "target": "ART-006"
+    },
+    {
+      "source": "ART-006",
+      "target": "ART-007"
+    },
+    {
+      "source": "ART-007",
+      "target": "ART-008"
+    },
+    {
+      "source": "ART-008",
+      "target": "ART-009"
+    }
+  ]

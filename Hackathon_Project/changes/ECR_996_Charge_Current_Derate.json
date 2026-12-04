@@ -1,0 +1,7 @@
+{
+  "ECR_ID": "ECR-996",
+  "description": "Requesting updates to Charge Current Derate based on recent fleet telemetry.",
+  "author": "Systems Eng Dept",
+  "priority": "MEDIUM",
+  "impact_scope": "Global Fleet"
+}

@@ -1,0 +1,53 @@
+{
+    "Battery": [
+        "CELLS_NODE_001",
+        "CELLS_NODE_042",
+        "CELLS_NODE_088",
+        "CELLS_NODE_150",
+        "CELLS_NODE_201"
+    ],
+
+    "Thermal": [
+        "THERMAL_NODE_001",
+        "THERMAL_NODE_042",
+        "THERMAL_NODE_088",
+        "THERMAL_NODE_150"
+    ],
+
+    "Inverter": [
+        "INVERTER_NODE_001",
+        "INVERTER_NODE_015",
+        "INVERTER_NODE_042",
+        "INVERTER_NODE_120"
+    ],
+
+    "Software": [
+        "SOFTWARE_NODE_001",
+        "SOFTWARE_NODE_050",
+        "SOFTWARE_NODE_120"
+    ],
+
+    "Comms": [
+        "COMMS_NODE_001",
+        "COMMS_NODE_010",
+        "COMMS_NODE_088"
+    ],
+
+    "HVIL": [
+        "HVIL_NODE_001",
+        "HVIL_NODE_025",
+        "HVIL_NODE_050"
+    ],
+
+    "Suppliers": [
+        "SUPPLIERS_NODE_001",
+        "SUPPLIERS_NODE_010",
+        "SUPPLIERS_NODE_050"
+    ],
+
+    "Master": [
+        "MASTER_INDEX_NODE_001",
+        "MASTER_INDEX_NODE_042",
+        "MASTER_INDEX_NODE_088"
+    ]
+}
